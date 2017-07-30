@@ -63,9 +63,9 @@ extra data and our default Data
 
 
 ## 	Trigger: 
-	### Description: Condition Statement which activates related plugin, It decides whether those Mandatory Tags and 
-	### 	   Optional Tags follow specific Constraint and the ParseTree fits Mood or Direction or Both of them.
-	### Contained Data:
+	 Description: Condition Statement which activates related plugin, It decides whether those Mandatory Tags and 
+	 	   Optional Tags follow specific Constraint and the ParseTree fits Mood or Direction or Both of them.
+	Contained Data:
 		1.String name
 		2.Set<String> mMandatoryTags 
 		
