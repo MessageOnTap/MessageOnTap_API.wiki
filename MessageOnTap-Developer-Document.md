@@ -13,6 +13,7 @@ Service/Activity Functionality:  Display the
 Description: The first line of the Bubble      
 
 	2.  HashMap Key: BUBBLE_SECOND_LINE          	Data content : (String)                     	
+
 Description: The second line of the Bubble      
 
 	3.  HashMap Key: QUERY_ID          		Data content : (Long)                     	
