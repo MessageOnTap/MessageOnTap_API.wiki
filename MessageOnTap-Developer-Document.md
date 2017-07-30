@@ -30,7 +30,7 @@ Description: The Message ID use to retrieve the specific Icon from Local
 
 
 
-Service/Activity Response Data:(In a HashMfap)
+## Service/Activity Response Data:(In a HashMfap)
 
 	1. HashMap Key: QUERY_ID          		Data content : (Long)                     	
 
@@ -43,10 +43,15 @@ Description: The status related how the Bubble was activated   (1 for clicked, 2
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 PluginData:
-	Object Tag:  The customized tags developer could add to the Message Processing Part of the program to access some extra data and our default Data  
+	
+Object Tag:  The customized tags developer could add to the Message Processing Part of the program to access some 
+
+extra data and our default Data  
+
 		Contained Data:
 			1.String name
 			2.Set<String> regularExpressionList
+
 		Method:
 			1.setName(String name)
 			2.setRegularExpression(Set<String> regularExpressionList)
