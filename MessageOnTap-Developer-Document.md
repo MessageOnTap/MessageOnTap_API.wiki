@@ -1,14 +1,32 @@
 # Activity/Service Name: Show Bubble
+
 Service Type: BackGround Service
+
 Service/Activity Category (UI/ PG/ Action Service/ Semantic Understanding): UI Service
+
 Service/Activity Functionality:  Display the 
 
 Service/Activity Request Data:(In a HashMap)
-	1.  HashMap Key: BUBBLE_FIRST_LINE          	Data content : (String)                     	Description: The first line of the Bubble      
-	2.  HashMap Key: BUBBLE_SECOND_LINE          	Data content : (String)                     	Description: The second line of the Bubble      
-	3.  HashMap Key: QUERY_ID          		Data content : (Long)                     	Description: The ID represent which query( which would relate to a Session Id and its task Id)
-	4.  HashMap Key: BUBBLE_POSITION    		Data content : (Long)                    	Description: The Vertical Position of the screen where the Bubble should be Shown
-	5.  HashMap Key: ICON_STRING          		Data content : (String)                     	Description: The Message ID use to retrieve the specific Icon from Local   
+
+	1.  HashMap Key: BUBBLE_FIRST_LINE          	Data content : (String)                     	
+
+Description: The first line of the Bubble      
+
+	2.  HashMap Key: BUBBLE_SECOND_LINE          	Data content : (String)                     	
+
+Description: The second line of the Bubble      
+
+	3.  HashMap Key: QUERY_ID          		Data content : (Long)                     	
+
+Description: The ID represent which query( which would relate to a Session Id and its task Id)
+
+	4.  HashMap Key: BUBBLE_POSITION    		Data content : (Long)                    	
+
+Description: The Vertical Position of the screen where the Bubble should be Shown
+
+	5.  HashMap Key: ICON_STRING          		Data content : (String)                     	
+
+Description: The Message ID use to retrieve the specific Icon from Local   
 
 
 
