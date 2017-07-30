@@ -31,8 +31,14 @@ Description: The Message ID use to retrieve the specific Icon from Local
 
 
 Service/Activity Response Data:(In a HashMfap)
-	1. HashMap Key: QUERY_ID          		Data content : (Long)                     	Description: The ID represent which query( which would relate to a Session Id and its task Id)
-	2. HashMap Key: BUBBLE_STATUS        		Data content : (Integer)                     	Description: The status related how the Bubble was activated   (1 for clicked, 2 for manualDismiss and 3 for autoDismiss)
+
+	1. HashMap Key: QUERY_ID          		Data content : (Long)                     	
+
+Description: The ID represent which query( which would relate to a Session Id and its task Id)
+
+	2. HashMap Key: BUBBLE_STATUS        		Data content : (Integer)                     	
+
+Description: The status related how the Bubble was activated   (1 for clicked, 2 for manualDismiss and 3 for autoDismiss)
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
