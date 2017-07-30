@@ -42,7 +42,7 @@ Description: The status related how the Bubble was activated   (1 for clicked, 2
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-PluginData:
+## PluginData:
 	
 Object Tag:  The customized tags developer could add to the Message Processing Part of the program to access some 
 
@@ -62,7 +62,7 @@ extra data and our default Data
 	------------------------------------------------------------------------------------------------------------------------
 
 
-	Trigger: 
+## 	Trigger: 
 	Description: Condition Statement which activates related plugin, It decides whether those Mandatory Tags and 
 		   Optional Tags follow specific Constraint and the ParseTree fits Mood or Direction or Both of them.
 	Contained Data:
