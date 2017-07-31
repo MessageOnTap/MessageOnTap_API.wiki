@@ -13,7 +13,7 @@ Here is an example in Google cloud API:
 
 Try the demo in the following link: https://cloud.google.com/natural-language/
 
-We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide the interface to let developers use **keyword** and **regular expression** to create customized tags. Common tags and Customized tags share the same data structure (only the setting of customized tags open to developers).  
+We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide the interface to let developers use **keyword** and **regular expression** to create customized tags. Common tags and Customized tags share the same data structure (only the setting of custom tags are open to developers).  
 
 ## Common Tag
 - Email
@@ -21,3 +21,40 @@ We provide common tags for developers which contain types such as person and pla
 - Person
 - Place
 - Event
+
+## Custom Tag
+Developers can set by themselves. 
+
+# Usage
+Here are some examples. 
+
+### Keyword
+Tag of Good Friend List:
+```java
+String mTagName = "tagName";
+Set<String> keywords = new HashSet();
+keywords.add("Mike");
+keywords.add("Fanglin");
+keywords.add("Mars");
+keywords.add("Adam");
+Tag mTag = new Tag():
+```
+### Regex
+Tag of Number:
+```java
+String mTagName = "tagName";
+Set<String> keywords = new HashSet();
+keywords.add("/^-?\d+$/");
+Tag mTag = new Tag():
+```
+
+Tag of Email:
+```java
+String mTagName = "tagName";
+Set<String> keywords = new HashSet();
+keywords.add("/^.+@.+$/");
+Tag mTag = new Tag():
+```
+
+
+
