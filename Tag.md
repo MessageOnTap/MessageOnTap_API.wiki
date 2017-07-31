@@ -6,6 +6,7 @@ For example, if your friend ask you in a message: 'Hi Mike, can you send me the 
 Here is an example in Google cloud api: 
 
 <img src = "https://github.com/chentc/MessageOnTap/blob/master/wiki/entityRecognition.png" width = "100%" hight = "100%">
+(Mike will be attached with tag 'PERSON')
 
 Try the demo in the following link:
 https://cloud.google.com/natural-language/
