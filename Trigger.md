@@ -3,8 +3,10 @@ Trigger is an important concept which requires developers to understand in the M
 
 # Usage
 ```java
-Tag mTagA;
-Tag mTagB;
+//Trigger Constructor Demo
+Tag mTagA; //An exist tag
+Tag mTagB; //An exist tag
+
 String triggerName = "triggerName";
 Set<Tag> madantoryTagSet = new HashSet();
 madantoryTagSet.add(mTagA);
@@ -12,6 +14,7 @@ madantoryTagSet.add(mTagB);
 Set<Tag> optionalTagSet = new HashSet(); //or null
 Mood requiredMood = Mood.INTERROGTIVE; //Mood.IMPERATIVE or null
 Direction requiredDirection = Direction.INCOMING; //Direction.OUTGOING or null
+
 Trigger mTrigger = new Trigger(triggerName, madantoryTagSet, optionalTagSet,
                                requiredMood, requiredDirection);
 ```
