@@ -1,5 +1,12 @@
-## Introduction
-We describe the speaker's tone in a sentence as Mood. 
+# Introduction
+We describe the speaker's tone in a sentence as Mood. Developers might care about if the sentence in a conversation is interrogative or not. 
+
+### Examples:
+#### Interrogative
+Can you send me the picture you took yesterday?
+#### Imperative
+Send me the google doc link!
+
 
 Mood contains three type:
 
