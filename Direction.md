@@ -15,13 +15,8 @@ Outgoing Messages
 
 
 Direction contains three types: **incoming**, **outgoing**, and **unknown**. 
-```java
-enum Direction{
-    INCOMING,
-    OUTGOING,
-    UNKNOWN
-}
-```
+
+
 ## Usage
 Developers can get it in ParseTree.
 ```java
