@@ -4,13 +4,13 @@ Trigger is an important concept which requires developers to understand in the M
 # Usage
 ```java
 //Trigger Constructor Demo
-Tag mTagA;                    //An exist tag
+Tag mTagA;                                        //An exist tag
 
 //Var init
 String triggerName = "triggerName";
 Set<Tag> madantoryTagSet = new HashSet();
-Set<Tag> optionalTagSet = new HashSet(); //or null
-Mood requiredMood = Mood.INTERROGTIVE; //Mood.IMPERATIVE or null
+Set<Tag> optionalTagSet = new HashSet();          //or null
+Mood requiredMood = Mood.INTERROGTIVE;            //Mood.IMPERATIVE or null
 Direction requiredDirection = Direction.INCOMING; //Direction.OUTGOING or null
 
 //Must contain Madatory Tag
