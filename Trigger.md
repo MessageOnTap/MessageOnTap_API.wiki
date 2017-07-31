@@ -15,17 +15,17 @@ Trigger is an important concept which requires developers to understand in the M
 ### Public Constructors
 ```java
 
-Trigger() 
+Trigger() {}
 
-Trigger(String name, Set<Tag> pluginMadatoryTags)
+Trigger(String name, Set<Tag> pluginMadatoryTags) {}
 
-Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags)
-
-Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, 
-        Set<Constraint> constraints) 
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags) {}
 
 Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, 
-        Set<Constraint> constraints, ParseTree.Mood mood, ParseTree.Direction direction) 
+        Set<Constraint> constraints) {}
+
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, 
+        Set<Constraint> constraints, ParseTree.Mood mood, ParseTree.Direction direction) {}
 ```
 
 ### Public Methods
