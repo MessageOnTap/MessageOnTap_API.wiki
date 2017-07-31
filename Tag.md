@@ -1,11 +1,4 @@
-A tag describes the pattern MessageOnTap uses for text understanding. A tag can be specified in the following ways:
+# Introduction
+In understanding a message, entity recognition is one of the most important things developers might care about. In MessageOnTap, for each meaningful word to developers, we give the word a 'tag'. For example, if your friend ask you in a message: 'Hi Mike, can you send me the google doc link'. In this case, the word 'Mike' will be attached with a 'PERSON' tag, which means Mike is a person. Another case would be: 'Let's meet at Gates Building'. 'Gates Building' will be attached with a 'PLACE' tag, which means the phrase, Gates Building, is a place.
 
-#### Regular Expression
-
-#### String literals 
-
-A list of keywords. If a word matches any words of the keyword list, the word will be tagged. 
-
-#### Entity Type
-
-This is used for built-in tags only. The entity-type can be Place Name, Person Name, Event Name and Time Expression.
+We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide interface to let developers create customized tags. 
