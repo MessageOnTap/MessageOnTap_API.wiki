@@ -5,3 +5,13 @@
 
 [Trigger](https://github.com/chentc/MessageOnTap/wiki/Trigger)
 - [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
+
+
+PluginData
+Session
+MessageOnTapPlugin
+
+PluginManagerService
+UIService
+ActionService
+PersonalGraphService
