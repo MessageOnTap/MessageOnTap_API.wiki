@@ -31,12 +31,15 @@ Trigger mTrigger = new Trigger(triggerName, madantoryTagSet, optionalTagSet,
 ```
 # Summary
 
-### Fields
+### Constructors Fields
 | DataType| Name|
 |-----|------|
-|enum| Mood |
-|enum| Direction |
-|enum| Relation |
+|String|triggerName|
+|Set<Tag>|madantoryTagSet|
+|Set<Tag>|optionalTagSet|
+|Set<Constraints>|constraintSet|
+|enum| requiredMood |
+|enum| requiredDirection |
 
 ### Public Constructors
 ```java
