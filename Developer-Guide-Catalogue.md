@@ -1,12 +1,7 @@
-### ParseTree
-    #### Node
-sg
-    #### Mood
-sdgf
-    #### Direction
-sdg
-    
-#### Trigger
+ParseTree
+- Node
+- Mood
+- Direction
 
-   Tag
-   
+Trigger
+- Tag
