@@ -11,15 +11,6 @@ constraint = new Constraint(A.getTagName(), B.getTagName(),
                             Relation.CONCATENATION); //Relation.SUBORDINATE
 ```
 # Summary
-
-### Fields
-| DataType| Name|
-|-----|------|
-|String| TAG_ID |
-|String| NAME |
-|String| KEYWORD_LIST |
-|String| ENTITY_NAME |
-
 ### Public Constructors
 |Function|
 |--------|
