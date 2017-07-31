@@ -7,7 +7,7 @@ The relation describes the relationship between two tags.
 |--------|----|
 |enum|Relation|
 
-|DataType|Name|
-|--------|----|
-|Relation|SUBORDINATE|
-|Relation|CONCATENATION|
+|DataType|Name|Description|
+|--------|----|-----------|
+|Relation|SUBORDINATE|Child Node|
+|Relation|CONCATENATION|At the same depth in parseTree|
