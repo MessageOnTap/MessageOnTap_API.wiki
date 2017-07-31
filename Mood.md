@@ -3,7 +3,7 @@ We describe the speaker's tone in a sentence as Mood. Developers might care abou
 
 ### Examples:
 #### Interrogative
-Can you send me the picture you took yesterday?
+![](https://github.com/chentc/MessageOnTap/blob/master/wiki/Interrogative.png)
 #### Imperative
 Send me the google doc link!
 
