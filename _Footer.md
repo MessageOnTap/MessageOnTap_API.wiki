@@ -1,3 +1,2 @@
 
-***
 2017 MessageOnTap
