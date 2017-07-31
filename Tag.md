@@ -16,11 +16,11 @@ Try the demo in the following link: https://cloud.google.com/natural-language/
 We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide the interface to let developers use **keyword** and **regular expression** to create customized tags. Common tags and Customized tags share the same data structure (only the setting of custom tags are open to developers).  
 
 ## Common Tag
-- Email  : Recognized as an email address entity. (eg: abc123@gmail.com)
-- Phone  : Recognized as a phone number entity.   (eg: 412-100-1001)
-- Person : Recognized as a person name entity.    (eg: Mike)
-- Place  : Recognized as a place entity.          (eg: Gates Building)
-- Event  : Recognized as an event entity.         (eg: Tylor Swift Concert)
+- Email  : (eg: abc123@gmail.com)
+- Phone  : (eg: 412-100-1001)
+- Person : (eg: Mike)
+- Place  : (eg: Gates Building)
+- Event  : (eg: Tylor Swift Concert)
 
 ## Custom Tag
 Developers can set by themselves. 
