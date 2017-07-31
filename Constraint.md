@@ -3,7 +3,7 @@ Constraint describes the relationship between two tags.
 
 # Usage
 ```java
-//Construct a new Tag
+//Construct a new object of Constraint Class
 Tag A;        //Tag A
 Tag B;        //Tag B
 Constraint constraint;
