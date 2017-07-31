@@ -19,7 +19,7 @@ Direction mDirection = parseTree.getDirection();
 
 Developers can set Direction in a trigger.
 
-You can find the Constructer in following link: https://github.com/chentc/MessageOnTap/wiki/Trigger
+You can find the **Trigger Constructer** in following link: https://github.com/chentc/MessageOnTap/wiki/Trigger
 ```java
 Direction mDirection = Direction.INCOMING//Direction.OUTGOING;
 Trigger mTrigger = new Trigger(name, pluginMadatoryTags, pluginOptionalTags, constraints
