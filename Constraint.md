@@ -1,8 +1,12 @@
 # Introduction
-Trigger is an important concept which requires developers to understand in the MessageOnTap framework. It describes the conditions that incoming data should satisfy to activate related plugins. In MessageOnTap, developers can customize their own trigger. 
+Constraint describes the relationship between two tags. 
 
 # Usage
-
+```java
+Tag A;        //Tag A
+Tag B;        //Tag B
+Constraint constraint = new Constraint(A.getTagName(), B.getTagName(), Relation.CONCATENATION); //Relation.SUBORDINATE
+```
 # Summary
 
 ### Fields
