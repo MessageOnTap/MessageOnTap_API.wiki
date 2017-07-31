@@ -8,10 +8,15 @@
 
 
 PluginData
+
 Session
+
 MessageOnTapPlugin
 
 PluginManagerService
+
 UIService
+
 ActionService
+
 PersonalGraphService
