@@ -66,6 +66,23 @@ Tag mTag = new Tag():
 
 # Summary
 
+### Fields
+| DataType| Name|
+|-----|------|
+|String| TAG_ID |
+|String| NAME |
+|String| KEYWORD_LIST |
+|String| ENTITY_NAME |
 
+### Public Constructors
+|Function|Description|
+|--------|-----------|
+|Tag ()|No Parameters|
+|Tag ( String name, Set<String> keywords )|Tag Name and Keywords|
+
+### Public Methods
+|Return Type|Function|
+|--------|-----------|
+|boolean|matchWord ( String word, String entity )|
 
 
