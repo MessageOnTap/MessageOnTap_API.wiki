@@ -22,4 +22,4 @@ constraint = new Constraint(A.getTagName(), B.getTagName(),
 ### Public Constructors
 |Function|
 |--------|
-|Constraint (String tagA_name, String tagB_name, Relation relation) |
+|Constraint ( String tagA_name, String tagB_name, Relation relation ) |
