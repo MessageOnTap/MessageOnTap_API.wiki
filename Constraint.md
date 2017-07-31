@@ -5,8 +5,9 @@ Constraint describes the relationship between two tags.
 ```java
 Tag A;        //Tag A
 Tag B;        //Tag B
-Constraint constraint = new Constraint(A.getTagName(), 
-B.getTagName(), Relation.CONCATENATION); //Relation.SUBORDINATE
+Constraint constraint;
+constraint = new Constraint(A.getTagName(), 
+          B.getTagName(), Relation.CONCATENATION); //Relation.SUBORDINATE
 ```
 # Summary
 
