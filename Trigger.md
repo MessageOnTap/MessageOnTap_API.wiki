@@ -8,16 +8,20 @@ Trigger is an important concept which requires developers to understand in the M
 ### Fields
 | DataType| Name|
 |-----|------|
-|String| TAG_ID |
-|String| NAME |
-|String| KEYWORD_LIST |
-|String| ENTITY_NAME |
+|enum| Mood |
+|enum| Direction |
+|enum| Relation |
 
 ### Public Constructors
 |Function|Description|
 |--------|-----------|
-|Tag ()|No Parameters|
-|Tag ( String name, Set<String> keywords )|Tag Name and Keywords|
+|Trigger()|No Parameters|
+|Trigger ( String name, Set<Tag> pluginMadatoryTags ) |Tag Name and Keywords|
+|Trigger ( String name, Set<Tag> pluginMadatoryTags ) |Tag Name and Keywords|
+|Trigger ( String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags ) |Tag Name and Keywords|
+|Trigger ( String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints ) |Tag Name and Keywords|
+|Trigger ( String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints
+            , ParseTree.Mood mood, ParseTree.Direction direction ) |Tag Name and Keywords|
 
 ### Public Methods
 |Return Type|Function|
