@@ -13,15 +13,19 @@ Trigger is an important concept which requires developers to understand in the M
 |enum| Relation |
 
 ### Public Constructors
-|Function|Description|
-|--------|-----------|
-|Trigger()|No Parameters|
-|Trigger ( String name, Set<Tag> pluginMadatoryTags ) |Tag Name and Keywords|
-|Trigger ( String name, Set<Tag> pluginMadatoryTags ) |Tag Name and Keywords|
-|Trigger ( String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags ) |Tag Name and Keywords|
-|Trigger ( String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints ) |Tag Name and Keywords|
-|Trigger ( String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints
-            , ParseTree.Mood mood, ParseTree.Direction direction ) |Tag Name and Keywords|
+```java
+
+Trigger() 
+
+Trigger(String name, Set<Tag> pluginMadatoryTags)
+
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags)
+
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints) 
+
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints, 
+    ParseTree.Mood mood, ParseTree.Direction direction) 
+```
 
 ### Public Methods
 |Return Type|Function|
