@@ -7,7 +7,7 @@ Tag A;        //Tag A
 Tag B;        //Tag B
 Constraint constraint;
 constraint = new Constraint(A.getTagName(), B.getTagName()
-                            , Relation.CONCATENATION); //Relation.SUBORDINATE
+                          , Relation.CONCATENATION); //Relation.SUBORDINATE
 ```
 # Summary
 
