@@ -7,6 +7,8 @@ DataType|Name
 --------|----------
 enum    |Direction
 
+Fields:
+
 |    DataType    | Field |
 | ---------- | --- |
 | Direction |  INCOMING |
