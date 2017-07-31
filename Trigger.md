@@ -6,18 +6,18 @@ Trigger is an important concept which requires developers to understand in the M
 The following are fields that Trigger class contains:
 
 ```java
-	//Trigger.java
+//Trigger.java
     private String triggerName;
 
-    private Set<String> mMadatoryTags;
+    private Set<String> madatoryTags;
 
-    private Set<String> mOptionalTags;
+    private Set<String> optionalTags;
 
-    private Set<Constraint> mConstraints;
+    private Set<Constraint> constraints;
 
-    private ParseTree.Mood mMood;
+    private ParseTree.Mood mood;
 
-    private ParseTree.Direction mDirection;
+    private ParseTree.Direction direction;
 
-    private String mPackageName; //TODO: Plugin Id
+    private String packageName; //TODO: Plugin Id
 ```
