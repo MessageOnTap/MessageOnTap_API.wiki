@@ -2,4 +2,22 @@
 
 Trigger is an important concept which requires developers to understand in the MessageOnTap framework. It describes the conditions that incoming data should satisfy to activate related plugins. In MessageOnTap, developers can customize their own trigger. 
 
-For example, if a developer is creating an auto-reply plugin which helps user to reply the messages from 
+## Trigger Class
+The following are fields that Trigger class contains:
+
+```java
+	//Trigger.java
+    private String triggerName;
+
+    private Set<String> mMadatoryTags;
+
+    private Set<String> mOptionalTags;
+
+    private Set<Constraint> mConstraints;
+
+    private ParseTree.Mood mMood;
+
+    private ParseTree.Direction mDirection;
+
+    private String mPackageName; //TODO: Plugin Id
+```
