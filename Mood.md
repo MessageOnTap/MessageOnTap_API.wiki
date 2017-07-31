@@ -3,7 +3,7 @@ We describe the speaker's tone in a sentence as Mood. Developers might care abou
 
 ### Examples:
 #### Interrogative
-![](https://github.com/chentc/MessageOnTap/blob/master/wiki/Interrogative.png)
+<img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/Interrogative.png" width="50%" height="50%">
 #### Imperative
 Send me the google doc link!
 
