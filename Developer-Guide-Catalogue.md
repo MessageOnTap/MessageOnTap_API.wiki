@@ -1,10 +1,8 @@
 #### ParseTree
 
-    Node
-
-    Mood
-
-   Direction
+    ##### Node
+    ##### Mood
+    ##### Direction
     
 #### Trigger
 
