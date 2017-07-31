@@ -31,8 +31,8 @@ Developers can set by themselves.
 Here are some examples. 
 
 ### Keyword Example
-"Good Friend" Tag
 ```java
+//"Good Friend" Tag
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
 keywords.add("Mike");
@@ -42,21 +42,30 @@ keywords.add("Adam");
 Tag mTag = new Tag():
 ```
 ### Regex Example
-Number Tag
 ```java
+//Number Tag
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
 keywords.add("/^-?\d+$/");
 Tag mTag = new Tag():
 ```
 
-Email Tag
 ```java
+//Email Tag
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
 keywords.add("/^.+@.+$/");
 Tag mTag = new Tag():
 ```
+
+## Tag Constructor
+### The 4 Steps
+1. Set a tag name. (like "Good friends")
+2. Set the keywords or Regex. (https://github.com/zeeshanu/learn-regex)
+3. Create new tag with constructor
+
+# Summary
+
 
 
 
