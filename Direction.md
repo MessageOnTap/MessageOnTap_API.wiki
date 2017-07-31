@@ -4,6 +4,15 @@ In a conversation, developers might care about whether a message is an incoming 
 
 ## Fields
 ### INCOMING
+Mood.INCOMING
+
+Incoming Messages
+
+### OUTGOING
+OUTGOING
+
+Outgoing Messages
+
 
 Direction contains three types: **incoming**, **outgoing**, and **unknown**. 
 ```java
