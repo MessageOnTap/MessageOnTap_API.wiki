@@ -1,2 +1,2 @@
-#Trigger
+# Trigger
 Trigger is an important concept in the MessageOnTap framework. 
