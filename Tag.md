@@ -10,7 +10,6 @@ Here is an example in Google cloud api:
 
 
 
-Try the demo in the following link:
-https://cloud.google.com/natural-language/
+Try the demo in the following link: https://cloud.google.com/natural-language/
 
 We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide interface to let developers create customized tags. 
