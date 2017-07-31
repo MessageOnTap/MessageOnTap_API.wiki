@@ -31,7 +31,7 @@ Developers can set by themselves.
 Here are some examples. 
 
 ### Keyword Example
-Tag of Good Friend List
+"Good Friend" Tag
 ```java
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
@@ -42,7 +42,7 @@ keywords.add("Adam");
 Tag mTag = new Tag():
 ```
 ### Regex Example
-Tag of Number
+Number Tag
 ```java
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
@@ -50,7 +50,7 @@ keywords.add("/^-?\d+$/");
 Tag mTag = new Tag():
 ```
 
-Tag of Email
+Email Tag
 ```java
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
