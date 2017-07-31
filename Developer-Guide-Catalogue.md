@@ -1,7 +1,7 @@
-#### ParseTree
-    ##### Node
-    ##### Mood
-    ##### Direction
+### ParseTree
+    #### Node
+    #### Mood
+    #### Direction
     
 #### Trigger
 
