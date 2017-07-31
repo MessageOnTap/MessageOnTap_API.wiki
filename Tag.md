@@ -16,13 +16,13 @@ Try the demo in the following link: https://cloud.google.com/natural-language/
 We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide the interface to let developers use **keyword** and **regular expression** to create customized tags. Common tags and Customized tags share the same data structure (only the setting of custom tags are open to developers).  
 
 ## Common Tag
-Tag|Examples
-|--|---------|
-|Email  | abc123@gmail.com|
-|Phone  | 412-100-1001|
-|Person | Mike|
-|Place  | Gates Building|
-|Event | Tylor Swift Concert|
+Tag|Description|Examples
+|--|---------|-----|
+|Email  |Email address| abc123@gmail.com|
+|Phone  |Phone number|412-100-1001|
+|Person |Person name|Mike|
+|Place  |Location name|Gates Building|
+|Event |Event name|Tylor Swift Concert|
 
 ## Custom Tag
 Developers can set by themselves. 
