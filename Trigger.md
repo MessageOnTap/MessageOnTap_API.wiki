@@ -21,10 +21,11 @@ Trigger(String name, Set<Tag> pluginMadatoryTags)
 
 Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags)
 
-Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints) 
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, 
+        Set<Constraint> constraints) 
 
-Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints, 
-    ParseTree.Mood mood, ParseTree.Direction direction) 
+Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, 
+        Set<Constraint> constraints, ParseTree.Mood mood, ParseTree.Direction direction) 
 ```
 
 ### Public Methods
