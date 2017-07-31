@@ -5,6 +5,7 @@
 
 [Trigger](https://github.com/chentc/MessageOnTap/wiki/Trigger)
 - [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
+- Constraints
 
 ## MessageOnTap
 
