@@ -27,18 +27,7 @@ Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags,
 Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, 
         Set<Constraint> constraints, ParseTree.Mood mood, ParseTree.Direction direction) {}
 ```
-
 ### Public Methods
 |Return Type|Function|
 |--------|-----------|
-|boolean|matchWord ( String word, String entity )|
-
-### Friend Methods
-|Return type|Function|
-|-----------|--------|
-|void|setName(String name)|
-|String|getName()|
-|void|setKeywordList()|
-|Set|getKeywordList()| (Shoule change to Keywords)
-|boolean|matchRE()|
-|boolean|matchEntity(String entity)|
+|boolean|matchTrigger ( ParseTree parseTree )|
