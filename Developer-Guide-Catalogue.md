@@ -1,7 +1,7 @@
 ParseTree
 - Node
-- ![Mood](fff)
-- Direction
+- [Mood](https://github.com/chentc/MessageOnTap/wiki/Mood)
+- [Direction](https://github.com/chentc/MessageOnTap/wiki/Direction)
 
 Trigger
-- Tag
+- [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
