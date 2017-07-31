@@ -7,16 +7,16 @@
 - [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
 
 
-PluginData
+- PluginData
 
-Session
+- Session
 
-MessageOnTapPlugin
+- MessageOnTapPlugin
 
-PluginManagerService
+- PluginManagerService
 
-UIService
+- UIService
 
-ActionService
+- ActionService
 
-PersonalGraphService
+- PersonalGraphService
