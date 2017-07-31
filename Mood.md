@@ -43,17 +43,20 @@ enum    |Mood
 
 # Fields
 
+
 ### IMPERATIVE
 
 Mood.IMPERATIVE
 
 Imperative mood in a message
 
+
 ### INTERROGTIVE
 
 Mood.OUTGOING
 
 Interrogtive mood in a message
+
 
 ### OTHER
 
