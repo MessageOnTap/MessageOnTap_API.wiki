@@ -11,5 +11,21 @@ enum Direction{
     UNKNOWN
 }
 ```
-
+## Usage
 Developers can get it in ParseTree.
+```java
+Direction mDirection = parseTree.getDirection();
+```
+
+Developers can set Direction in a trigger.
+'''java
+//edu.cmu.chimps.messageontap_api.Trigger.java
+ public Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints
+            , ParseTree.Mood mood, ParseTree.Direction direction){
+    //Trigger Setting Function
+}
+'''
+
+'''java
+Trigger mTrigger = new Trigger():
+'''
