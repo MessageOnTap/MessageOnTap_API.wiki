@@ -20,12 +20,14 @@ Mood mMood = parseTree.getMood();
 Developers can set Direction in a trigger.
 ```java
 Mood mMood = Mood.INTERROGTIVE//Mood.IMPERATIVE;
-Trigger mTrigger = new Trigger(name, pluginMadatoryTags, pluginOptionalTags, constraints
+Trigger mTrigger = new Trigger(name, pluginMadatoryTags, pluginOptionalTags
+            , constraints
             , mMood, direction):
 ```
 
 # Summary
 ### Type
+
 DataType|Name
 --------|----------
 enum    |Mood
@@ -40,6 +42,7 @@ enum    |Mood
 
 
 # Fields
+
 ### IMPERATIVE
 Mood.IMPERATIVE
 
