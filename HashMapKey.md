@@ -1,0 +1,99 @@
+Key:----------------------------------------Person-----------------------------------------------------------
+	Graph.Person.TYPE
+	Graph.Person.NAME
+	Graph.Person.PHONE_NUMBER
+	Graph.Person.WORK_PHONE_NUMBER
+	Graph.Person.HOME_PHONE_NUMBER
+	Graph.Person.EMAIL_ADDRESS
+	Graph.Person.CONTACT_ID
+	Graph.Person.NODE_ID
+--------------------------------------------IMAGE-----------------------------------------------------------
+	Graph.Image.TYPE
+	Graph.Image.URI
+	Graph.Image.TAKEN_TIME
+	Graph.Image.NODE_ID
+--------------------------------------------PLACE-----------------------------------------------------------
+	Graph.Place.TYPE
+	Graph.Place.NAME
+	Graph.Place.GPS_COORDINATE
+	Graph.Place.STREET_ADDRESS
+	Graph.Place.PLACE_CATEGORY(the old place type)
+	Graph.Place.NODE_ID
+--------------------------------------------EVENT-----------------------------------------------------------
+	Graph.Event.TYPE
+	Graph.Event.NAME
+	Graph.Event.START_TIME
+	Graph.Event.END_TIME
+	Graph.Event.EVENT_CATEGORY(the old event type)
+	Graph.Event.CALENDAR_ID
+	Graph.Event.TIME
+	Graph.Event.NODE_ID
+--------------------------------------------BROWSERSEARCH-------------------------------------------------
+	Graph.BrowserSearch.TYPE
+	Graph.BrowserSearch.TITLE
+	Graph.BrowserSearch.NODE_ID
+--------------------------------------------BROWSERVISIT----------------------------------------------------
+	Graph.BrowseVisit.TYPE
+	Graph.BrowseVisit.TITLE
+	Graph.BrowseVisit.URL
+	Graph.BrowseVisit.NODE_ID
+--------------------------------------------FLIGHT-----------------------------------------------------------
+	Graph.Flight.TYPE
+	Graph.Flight.ARRIVAL_AIRPORT
+	Graph.Flight.ARRIVAL_TIME
+	Graph.Flight.DEPARTURE_AIRPORT
+	Graph.Flight.DEPARTURE_TIME
+	Graph.Flight.FLIGHT_NUMBER
+	Graph.Flight.FLIGHT_SELLER
+	Graph.Flight.NODE_ID
+--------------------------------------------TICKET-----------------------------------------------------------
+	Graph.Ticket.TYPE
+	Graph.Ticket.NUMBER
+	Graph.Ticket.SEAT
+	Graph.Ticket.OWNER
+	Graph.Ticket.DESCRIPTION
+	Graph.Ticket.NODE_ID
+--------------------------------------------ORDER-----------------------------------------------------------
+	Graph.Order.TYPE
+	Graph.Order.NUMBER
+	Graph.Order.SELLER
+	Graph.Order.NODE_ID
+--------------------------------------------DOCUMENT-------------------------------------------------------
+	Graph.Document.TYPE
+	Graph.Document.ID
+	Graph.Document.TITLE
+	Graph.Document.CREATED_TIME
+	Graph.Document.MODIFIED_TIME
+	Graph.Document.DESCRIPTION_TIME
+	Graph.Document.SIZE
+	Graph.Document.NODE_ID
+---------------------------------------------------------------------------------------------------
+    	Graph.SYNTAX_TREE
+	Graph.CARD_LIST              
+
+
+
+CURRENT_MESSAGE_CONTACT_NAME
+CURRENT_MESSAGE_RELATIVE_POSITION              
+CURRENT_MESSAGE_EMBEDDED_TIME
+CURRENT_MESSAGE_TEXT_BOX_ACCESSIBILITY_NODE_INFO
+
+
+Session.TRIGGER_SOURCE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
