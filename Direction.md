@@ -5,16 +5,21 @@ In a conversation, developers might care about whether a message is an incoming 
 # Summary
 DataType|Name
 --------|----------
-enum    |Mood
+enum    |Direction
+
+|    DataType    | Field |
+| ---------- | --- |
+| Direction |  INCOMING |
+| Direction       |  OUTGOING |
 
 # Fields
 ## INCOMING
-Mood.INCOMING
+Direction.INCOMING
 
 Incoming Messages
 
 ## OUTGOING
-OUTGOING
+Direction.OUTGOING
 
 Outgoing Messages
 
