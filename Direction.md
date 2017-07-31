@@ -8,7 +8,7 @@ DataType|Name
 --------|----------
 enum    |Direction
 
-### Fields:
+### Fields
 
 |    DataType    | Field |
 | ---------- | --- |
