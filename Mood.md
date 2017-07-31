@@ -6,8 +6,8 @@ We describe the speaker's tone in a sentence as Mood. Developers might care abou
 <img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/Interrogative.png" width="50%" height="50%"/>
 
 #### Imperative
-Send me the google doc link!
 
+<img src = "https://github.com/chentc/MessageOnTap/blob/master/wiki/Imperative.png" width = "50%" height = "50%"/>
 
 Mood contains three type:
 
