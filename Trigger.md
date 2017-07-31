@@ -6,7 +6,7 @@ Trigger is an important concept which requires developers to understand in the M
 The following are fields that Trigger class contains:
 
 ```java
-//Trigger.java
+    //Trigger.java
     private String triggerName;
 
     private Set<String> madatoryTags;
