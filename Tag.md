@@ -13,4 +13,11 @@ Here is an example in Google cloud API:
 
 Try the demo in the following link: https://cloud.google.com/natural-language/
 
-We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide the interface to let developers use **keyword** and **regular expression** to create customized tags. 
+We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide the interface to let developers use **keyword** and **regular expression** to create customized tags. Common tags and Customized tags share the same data structure (only the setting of customized tags open to developers).  
+
+## Common Tag
+- Email
+- Phone
+- Person
+- Place
+- Event
