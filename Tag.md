@@ -85,4 +85,12 @@ Tag mTag = new Tag():
 |--------|-----------|
 |boolean|matchWord ( String word, String entity )|
 
-
+### Friend Methods
+|Return type|Function|
+|-----------|--------|
+|void|setName(String name)|
+|String|getName()|
+|void|setKeywordList()|
+|Set|getKeywordList()| (Shoule change to Keywords)
+|boolean|matchRE()|
+|boolean|matchEntity(String entity)|
