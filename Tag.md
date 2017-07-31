@@ -8,6 +8,7 @@ Here is an example in Google cloud api:
 <img src = "https://github.com/chentc/MessageOnTap/blob/master/wiki/entityRecognition.png" width = "100%" hight = "100%">
 ("Mike" is attached with tag 'PERSON', "Gates Building" is attached with tag 'PLACE')
 
+
 Try the demo in the following link:
 https://cloud.google.com/natural-language/
 
