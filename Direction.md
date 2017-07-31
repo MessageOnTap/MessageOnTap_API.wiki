@@ -18,14 +18,10 @@ Direction mDirection = parseTree.getDirection();
 ```
 
 Developers can set Direction in a trigger.
-```java
-//edu.cmu.chimps.messageontap_api.Trigger.java
- public Trigger(String name, Set<Tag> pluginMadatoryTags, Set<Tag> pluginOptionalTags, Set<Constraint> constraints
-            , ParseTree.Mood mood, ParseTree.Direction direction){
-    //Trigger Setting Function
-}
-```
 
+You can find the Constructer in following link: ![]https://github.com/chentc/MessageOnTap/wiki/Trigger
 ```java
-Trigger mTrigger = new Trigger():
+Direction mDirection = Direction.INCOMING//Direction.OUTGOING;
+Trigger mTrigger = new Trigger(name, pluginMadatoryTags, pluginOptionalTags, constraints
+            , mood, mDirection):
 ```
