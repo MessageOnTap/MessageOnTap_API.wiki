@@ -44,32 +44,19 @@ enum    |Mood
 # Fields
 
 ### IMPERATIVE
+
 Mood.IMPERATIVE
 
 Imperative mood in a message
 
 ### INTERROGTIVE
+
 Mood.OUTGOING
 
 Interrogtive mood in a message
 
 ### OTHER
+
 Mood.OTHER
 
 Other moods (Statement...) in a message
-
-Direction contains three types: **incoming**, **outgoing**, and **unknown**. 
-
-
-Mood contains three type:
-
-```java
-//imperative mood, interrogative mood, other mood
-enum Mood{
-    IMPERATIVE,
-    INTERROGATIVE,
-    OTHER
-}
-```
-
-Developers can get the mood prediction in a ParseTree.
