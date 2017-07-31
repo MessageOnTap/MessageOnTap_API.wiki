@@ -1,14 +1,14 @@
-## Introduction
+# Introduction
 In a conversation, developers might care about whether a message is an incoming or outgoing one, which might trigger different moves. 
 <img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/directionWiki.png" width="50%" height="50%">
 
-## Fields
-### INCOMING
+# Fields
+## INCOMING
 Mood.INCOMING
 
 Incoming Messages
 
-### OUTGOING
+## OUTGOING
 OUTGOING
 
 Outgoing Messages
@@ -17,7 +17,7 @@ Outgoing Messages
 Direction contains three types: **incoming**, **outgoing**, and **unknown**. 
 
 
-## Usage
+# Usage
 Developers can get it in ParseTree.
 ```java
 Direction mDirection = parseTree.getDirection();
