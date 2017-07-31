@@ -4,7 +4,7 @@ Trigger is an important concept which requires developers to understand in the M
 # Usage
 ```java
 //Trigger Constructor Demo
-Tag mTagA; //An exist tag
+Tag mTagA;                    //An exist tag
 
 //Var init
 String triggerName = "triggerName";
