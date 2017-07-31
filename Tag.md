@@ -3,4 +3,6 @@ In understanding a message, entity recognition is one of the most important thin
 
 For example, if your friend ask you in a message: 'Hi Mike, can you send me the google doc link'. In this case, the word 'Mike' will be attached with a 'PERSON' tag, which means Mike is a person. Another case would be: 'Let's meet at Gates Building'. 'Gates Building' will be attached with a 'PLACE' tag, which means the phrase, Gates Building, is a place.
 
+<img src = "https://github.com/chentc/MessageOnTap/blob/master/wiki/entityRecognition.png" width = "50%" hight = "50%">
+
 We provide common tags for developers which contain types such as person and place. However, because the developer may care about other keywords in the sentence, we provide interface to let developers create customized tags. 
