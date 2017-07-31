@@ -32,12 +32,12 @@ Trigger mTrigger = new Trigger(triggerName, madantoryTagSet, optionalTagSet,
 # Summary
 
 ### Constructors Fields
-| DataType| Name|
-|-----|------|
-|String|triggerName|
-|Set<Tag>|madantoryTagSet|
-|Set<Tag>|optionalTagSet|
-|Set<Constraints>|constraintSet|
+| DataType   | Name|
+|----------|------|
+|String |triggerName|
+|Set <Tag> |madantoryTagSet|
+|Set <Tag> |optionalTagSet|
+|Set <Constraints> |constraintSet|
 |enum| requiredMood |
 |enum| requiredDirection |
 
