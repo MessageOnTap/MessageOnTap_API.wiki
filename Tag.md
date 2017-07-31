@@ -28,8 +28,8 @@ Developers can set by themselves.
 # Usage
 Here are some examples. 
 
-### Keyword
-Tag of Good Friend List:
+### Keyword Example
+Tag of Good Friend List
 ```java
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
@@ -39,8 +39,8 @@ keywords.add("Mars");
 keywords.add("Adam");
 Tag mTag = new Tag():
 ```
-### Regex
-Tag of Number:
+### Regex Example
+Tag of Number
 ```java
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
@@ -48,7 +48,7 @@ keywords.add("/^-?\d+$/");
 Tag mTag = new Tag():
 ```
 
-Tag of Email:
+Tag of Email
 ```java
 String mTagName = "tagName";
 Set<String> keywords = new HashSet();
