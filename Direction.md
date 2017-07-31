@@ -32,12 +32,12 @@ enum    |Direction
 | Direction       |  OUTGOING |
 
 # Fields
-## INCOMING
+### INCOMING
 Direction.INCOMING
 
 Incoming Messages
 
-## OUTGOING
+### OUTGOING
 Direction.OUTGOING
 
 Outgoing Messages
