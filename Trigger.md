@@ -6,20 +6,28 @@ Trigger is an important concept which requires developers to understand in the M
 ```java
 //Trigger Constructor Demo
 Tag mTagA;                                        //An exist tag
+Tag mTagB;
 
 //Var init
 String triggerName = "triggerName";
 Set<Tag> madantoryTagSet = new HashSet();
 Set<Tag> optionalTagSet = new HashSet();          //or null
+Set<Constraint> constraintSet = new HashSet();
 Mood requiredMood = Mood.INTERROGTIVE;            //Mood.IMPERATIVE or null
 Direction requiredDirection = Direction.INCOMING; //Direction.OUTGOING or null
+
+
+//Constraint
+Constraint constraint = new Constraint(mTagA.getTagName(), mTagB.getTagName, 
+                                       Relation.CONCATENATION); //Relation.SUBORDINATE
+constraintSet.add(constraint);
 
 //Must contain Madatory Tag
 madantoryTagSet.add(mTagA);
 
 //Constructor
 Trigger mTrigger = new Trigger(triggerName, madantoryTagSet, optionalTagSet,
-                               requiredMood, requiredDirection);
+                               constraintSet, requiredMood, requiredDirection);
 ```
 # Summary
 
