@@ -7,11 +7,11 @@
    - [    Direction](https://github.com/chentc/MessageOnTap/wiki/Direction)
 
 - [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
-- Constraints
+- [Constraints](https://github.com/chentc/MessageOnTap/wiki/Constraint)
 
 ## MessageOnTap
 
-- PluginData
+- [PluginData](https://github.com/chentc/MessageOnTap/wiki/PluginData)
 
 - Session
 
