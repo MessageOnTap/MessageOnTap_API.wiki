@@ -1,4 +1,3 @@
-# Introduction
 The relation describes the relationship between two tags. 
 
 # Summary
