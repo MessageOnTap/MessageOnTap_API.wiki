@@ -56,59 +56,68 @@
 |Field|Key Name|Description|
 |------|---|--------|
 |Type| Graph.BrowseVisit.TYPE |"browser_search"|
-|Title| Graph.BrowseVisit.TITLE |Title of history website|
-|Node id| Graph.BrowseVisit.URL |Node id in ParseTree|
+|Title| Graph.BrowseVisit.TITLE |Website Title|
+|URL| Graph.BrowseVisit.URL |Website URL|
 |Node id| Graph.BrowserVisit.NODE_ID |Node id in ParseTree|
 
 
---------------------------------------------BROWSERVISIT----------------------------------------------------
-	Graph.BrowseVisit.TYPE
-	Graph.BrowseVisit.TITLE
-	Graph.BrowseVisit.URL
-	Graph.BrowseVisit.NODE_ID
---------------------------------------------FLIGHT-----------------------------------------------------------
-	Graph.Flight.TYPE
-	Graph.Flight.ARRIVAL_AIRPORT
-	Graph.Flight.ARRIVAL_TIME
-	Graph.Flight.DEPARTURE_AIRPORT
-	Graph.Flight.DEPARTURE_TIME
-	Graph.Flight.FLIGHT_NUMBER
-	Graph.Flight.FLIGHT_SELLER
-	Graph.Flight.NODE_ID
---------------------------------------------TICKET-----------------------------------------------------------
-	Graph.Ticket.TYPE
-	Graph.Ticket.NUMBER
-	Graph.Ticket.SEAT
-	Graph.Ticket.OWNER
-	Graph.Ticket.DESCRIPTION
-	Graph.Ticket.NODE_ID
---------------------------------------------ORDER-----------------------------------------------------------
-	Graph.Order.TYPE
-	Graph.Order.NUMBER
-	Graph.Order.SELLER
-	Graph.Order.NODE_ID
---------------------------------------------DOCUMENT-------------------------------------------------------
-	Graph.Document.TYPE
-	Graph.Document.ID
-	Graph.Document.TITLE
-	Graph.Document.CREATED_TIME
-	Graph.Document.MODIFIED_TIME
-	Graph.Document.DESCRIPTION_TIME
-	Graph.Document.SIZE
-	Graph.Document.NODE_ID
----------------------------------------------------------------------------------------------------
-    	Graph.SYNTAX_TREE
-	Graph.CARD_LIST              
+## Flight
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.Flight.TYPE |"flight"|
+|Arrival airport| Graph.Flight.ARRIVAL_AIRPORT |The arrival airport of flight|
+|Arrival time| Graph.Flight.ARRIVAL_TIME |The arrival time of flight|
+|Departure airport| Graph.Flight.DEPARTURE_AIRPORT |The departure airport of flight|
+|Departure time| Graph.Flight.DEPARTURE_TIME |The departure time of flight|
+|Flight number| Graph.Flight.FLIGHT_NUMBER | Flight number|
+|Flight seller| Graph.Flight.FLIGHT_SELLER |Flight seller|
+|Node id| Graph.Flight.NODE_ID |Node id in ParseTree|
+
+## Ticket
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.Ticket.TYPE |"ticket"|
+|Number| Graph.Ticket.NUMBER |Ticket's number|
+|Seat| Graph.Ticket.SEAT |The seat number of ticket|
+|Owner| Graph.Ticket.OWNER |The Owner of the ticket|
+|Description| Graph.Ticket.DESCRIPTION |The detailed description of ticket|
+|Node id| Graph.Ticket.NODE_ID |Node id in ParseTree|
 
 
+## Order
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.Order.TYPE |"order"|
+|Number| Graph.Order.NUMBER |Order's number|
+|Seller| Graph.Order.SELLER |The seller of the order|
+|Node id| Graph.Order.NODE_ID |Node id in ParseTree|
 
+## Document
+
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.Document.TYPE |"document"|
+|ID| Graph.Document.ID |The id of document|
+|Title| Graph.Document.TITLE |The title of document|
+|Created time| Graph.Document.CREATED_TIME |The create time of document|
+|Modified time| Graph.Document.MODIFIED_TIME |The last modified time of document|
+|Description time| Graph.Document.DESCRIPTION_TIME |Mars has no idea what is this|
+|Size| Graph.Document.SIZE |The size of the document|
+|Node id| Graph.Document.CREATED_TIME |Node id in ParseTree|
+
+## Other Fields
+Graph.SYNTAX_TREE
+Graph.CARD_LIST       
 CURRENT_MESSAGE_CONTACT_NAME
 CURRENT_MESSAGE_RELATIVE_POSITION              
 CURRENT_MESSAGE_EMBEDDED_TIME
-CURRENT_MESSAGE_TEXT_BOX_ACCESSIBILITY_NODE_INFO
-
-
+CURRENT_MESSAGE_TEXT_BOX_ACCESSIBILITY_NODE_INFO       
 Session.TRIGGER_SOURCE
+
+
+
+
+
 
 
 
