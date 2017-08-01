@@ -18,16 +18,16 @@
  |Taken time| Graph.Image.TAKEN_TIME |Time when picture was took|
  |Node id| Graph.Image.NODE_ID | Node id in ParseTree|
 
+## Place
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.Place.Type |"place"|
+|Name| Graph.Place.NAME |Place Name|
+|GPS Coordinate| Graph.Place.GPS_COORDINATE |GPS Coordinate get from system|
+|Stress Address| Graph.Place.STREET_ADDRESS |Street name and No.|
+|PLACE_CATEGORY| Graph.Place.PLACE_CATEGORY |The visited places|
+|Node id| Graph.Place.NODE_ID |Node id in ParseTree|
 
-
-
---------------------------------------------PLACE-----------------------------------------------------------
-	Graph.Place.TYPE
-	Graph.Place.NAME
-	Graph.Place.GPS_COORDINATE
-	Graph.Place.STREET_ADDRESS
-	Graph.Place.PLACE_CATEGORY(the old place type)
-	Graph.Place.NODE_ID
 --------------------------------------------EVENT-----------------------------------------------------------
 	Graph.Event.TYPE
 	Graph.Event.NAME
