@@ -10,6 +10,7 @@
 |Contact| Graph.Person.CONTACT_ID |Id in PersonalGraph Contact|
 |Node id| Graph.Person.NODE_ID |Node id in ParseTree|
 
+
 ## Image
 |Field|Key Name|Description|
 |------|---|--------|
@@ -17,6 +18,7 @@
  |Uri| Graph.Image.URI |Uri in Android System|
  |Taken time| Graph.Image.TAKEN_TIME |Time when picture was took|
  |Node id| Graph.Image.NODE_ID | Node id in ParseTree|
+
 
 ## Place
 |Field|Key Name|Description|
@@ -41,12 +43,23 @@
 |Time| Graph.Event.TIME |Time|
 |Node id| Graph.Event.NODE_ID |Node id in ParseTree|
 
+
 ## Browser Search
 |Field|Key Name|Description|
 |------|---|--------|
 |Type| Graph.BrowserSearch.TYPE |"browser_search"|
-|Title| Graph.BrowserSearch.TITLE |Title of history website|
+|Title| Graph.BrowserSearch.TITLE |The website search keyword|
 |Node id| Graph.BrowserSearch.NODE_ID |Node id in ParseTree|
+
+
+## Browser Visit
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.BrowseVisit.TYPE |"browser_search"|
+|Title| Graph.BrowseVisit.TITLE |Title of history website|
+|Node id| Graph.BrowseVisit.URL |Node id in ParseTree|
+|Node id| Graph.BrowserVisit.NODE_ID |Node id in ParseTree|
+
 
 --------------------------------------------BROWSERVISIT----------------------------------------------------
 	Graph.BrowseVisit.TYPE
