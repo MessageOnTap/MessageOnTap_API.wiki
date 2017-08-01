@@ -1,4 +1,4 @@
-|Key|Key Name|Description|
+|Field|Key Name|Description|
 |------|---|--------|
 |Type|Graph.Person.TYPE|"person"|
 |Name| Graph.Person.NAME |Person's name|
@@ -10,7 +10,7 @@
 |Node id| Graph.Person.NODE_ID |Node id in ParseTree|
 
 
-|Key|Key Name|
+|Field|Key Name|Description|
 |------|---|--------|
 |Type| Graph.Image.TYPE |"image"|
  |Uri| Graph.Image.URI |Uri in Android System|
