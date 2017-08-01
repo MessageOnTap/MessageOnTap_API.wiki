@@ -1,3 +1,4 @@
+## Person
 |Field|Key Name|Description|
 |------|---|--------|
 |Type|Graph.Person.TYPE|"person"|
@@ -9,7 +10,7 @@
 |Contact| Graph.Person.CONTACT_ID |Id in PersonalGraph Contact|
 |Node id| Graph.Person.NODE_ID |Node id in ParseTree|
 
-
+## Image
 |Field|Key Name|Description|
 |------|---|--------|
 |Type| Graph.Image.TYPE |"image"|
