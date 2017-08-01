@@ -28,15 +28,19 @@
 |PLACE_CATEGORY| Graph.Place.PLACE_CATEGORY |The visited places|
 |Node id| Graph.Place.NODE_ID |Node id in ParseTree|
 
---------------------------------------------EVENT-----------------------------------------------------------
-	Graph.Event.TYPE
-	Graph.Event.NAME
-	Graph.Event.START_TIME
-	Graph.Event.END_TIME
-	Graph.Event.EVENT_CATEGORY(the old event type)
-	Graph.Event.CALENDAR_ID
-	Graph.Event.TIME
-	Graph.Event.NODE_ID
+
+## Event
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.Event.Type |"event"|
+|Name| Graph.Event.NAME |Event Name|
+|Start time| Graph.Event.START_TIME |The start time of event|
+|End time| Graph.Event.END_TIME |The end time of event|
+|Event category| Graph.Event.EVENT_CATEGORY |Mars don't know what is this|
+|Calendar|Graph.Event.CALENDAR_ID|Id in Calendar|
+|Time| Graph.Event.TIME |Time|
+|Node id| Graph.Event.NODE_ID |Node id in ParseTree|
+
 --------------------------------------------BROWSERSEARCH-------------------------------------------------
 	Graph.BrowserSearch.TYPE
 	Graph.BrowserSearch.TITLE
