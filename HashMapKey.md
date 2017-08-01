@@ -47,6 +47,7 @@
 |Type| Graph.BrowserSearch.TYPE |"browser_search"|
 |Title| Graph.BrowserSearch.TITLE |Title of history website|
 |Node id| Graph.BrowserSearch.NODE_ID |Node id in ParseTree|
+
 --------------------------------------------BROWSERVISIT----------------------------------------------------
 	Graph.BrowseVisit.TYPE
 	Graph.BrowseVisit.TITLE
