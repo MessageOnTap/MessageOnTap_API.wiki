@@ -1,21 +1,23 @@
-|Entity|Key|Key Name|
+|Key|Key Name|Description|
 |------|---|--------|
-|Person|Type|Graph.Person.TYPE|
-| Person |Name| Graph.Person.NAME |
-| Person |Phone Number| Graph.Person.PHONE_NUMBER |
-| Person |Work Phone Number| Graph.Person.WORK_PHONE_NUMBER |
-| Person |Home Phone Number| Graph.Person.HOME_PHONE_NUMBER |
-| Person |Email| Graph.Person.EMAIL_ADDRESS |
-|Person|Contact| Graph.Person.CONTACT_ID |
-|Person|Node id| Graph.Person.NODE_ID |
+|Type|Graph.Person.TYPE|"person"|
+|Name| Graph.Person.NAME |Person's name|
+|Phone Number| Graph.Person.PHONE_NUMBER |Person's phone number|
+|Work Phone Number| Graph.Person.WORK_PHONE_NUMBER |Person's work phone number|
+|Home Phone Number| Graph.Person.HOME_PHONE_NUMBER |Person's home number|
+|Email| Graph.Person.EMAIL_ADDRESS |Person's email address|
+|Contact| Graph.Person.CONTACT_ID |Id in PersonalGraph Contact|
+|Node id| Graph.Person.NODE_ID |Node id in ParseTree|
 
 
-|Entity|Key|Key Name|
+|Key|Key Name|
 |------|---|--------|
-|Image|Type| Graph.Image.TYPE |
-| Image |Uri| Graph.Image.URI |
-| Image |Taken time| Graph.Image.TAKEN_TIME |
-| Image |Node id| Graph.Image.NODE_ID | 
+|Type| Graph.Image.TYPE |"image"|
+ |Uri| Graph.Image.URI |Uri in Android System|
+ |Taken time| Graph.Image.TAKEN_TIME |Time when picture was took|
+ |Node id| Graph.Image.NODE_ID | Node id in ParseTree|
+
+
 
 
 --------------------------------------------PLACE-----------------------------------------------------------
