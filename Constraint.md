@@ -1,4 +1,3 @@
-# Introduction
 Constraint describes the relationship between two tags. 
 
 # Usage
