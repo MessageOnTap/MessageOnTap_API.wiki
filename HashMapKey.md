@@ -1,12 +1,14 @@
-Key:----------------------------------------Person-----------------------------------------------------------
-	Graph.Person.TYPE
-	Graph.Person.NAME
-	Graph.Person.PHONE_NUMBER
-	Graph.Person.WORK_PHONE_NUMBER
-	Graph.Person.HOME_PHONE_NUMBER
-	Graph.Person.EMAIL_ADDRESS
-	Graph.Person.CONTACT_ID
-	Graph.Person.NODE_ID
+|Entity|Key|Key Name|
+|------|---|--------|
+|Person|Type|Graph.Person.TYPE|
+| Person |Name| Graph.Person.NAME |
+| Person |Phone Number| Graph.Person.PHONE_NUMBER |
+| Person |Work Phone Number| Graph.Person.WORK_PHONE_NUMBER |
+| Person |Home Phone Number| Graph.Person.HOME_PHONE_NUMBER |
+| Person |Email| Graph.Person.EMAIL_ADDRESS |
+|Person|Contact| Graph.Person.CONTACT_ID |
+|Person|Node id| Graph.Person.NODE_ID |
+
 --------------------------------------------IMAGE-----------------------------------------------------------
 	Graph.Image.TYPE
 	Graph.Image.URI
