@@ -1,4 +1,3 @@
-# Introduction
 We describe the speaker's tone in a sentence as Mood. Developers might care about if the sentence in a conversation is interrogative or not. 
 
 ### Examples:
