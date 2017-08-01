@@ -41,10 +41,12 @@
 |Time| Graph.Event.TIME |Time|
 |Node id| Graph.Event.NODE_ID |Node id in ParseTree|
 
---------------------------------------------BROWSERSEARCH-------------------------------------------------
-	Graph.BrowserSearch.TYPE
-	Graph.BrowserSearch.TITLE
-	Graph.BrowserSearch.NODE_ID
+## Browser Search
+|Field|Key Name|Description|
+|------|---|--------|
+|Type| Graph.BrowserSearch.TYPE |"browser_search"|
+|Title| Graph.BrowserSearch.TITLE |Title of history website|
+|Node id| Graph.BrowserSearch.NODE_ID |Node id in ParseTree|
 --------------------------------------------BROWSERVISIT----------------------------------------------------
 	Graph.BrowseVisit.TYPE
 	Graph.BrowseVisit.TITLE
