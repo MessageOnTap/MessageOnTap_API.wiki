@@ -14,7 +14,7 @@ Here is the Graph HashMap Key developers may use.
 # Usage
 ```java
 import edu.cmu.chimps.messageontap_api.Tag;
-improt edu.cmu.chimps.messageontap_api.ParseTree;
+import edu.cmu.chimps.messageontap_api.ParseTree;
 import edu.cmu.chimps.messageontap_api.EntityAttributes;
 
 Node newNode = new Node();
