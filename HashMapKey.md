@@ -9,11 +9,15 @@
 |Person|Contact| Graph.Person.CONTACT_ID |
 |Person|Node id| Graph.Person.NODE_ID |
 
---------------------------------------------IMAGE-----------------------------------------------------------
-	Graph.Image.TYPE
-	Graph.Image.URI
-	Graph.Image.TAKEN_TIME
-	Graph.Image.NODE_ID
+
+|Entity|Key|Key Name|
+|------|---|--------|
+|Image|Type| Graph.Image.TYPE |
+| Image |Uri| Graph.Image.URI |
+| Image |Taken time| Graph.Image.TAKEN_TIME |
+| Image |Node id| Graph.Image.NODE_ID | 
+
+
 --------------------------------------------PLACE-----------------------------------------------------------
 	Graph.Place.TYPE
 	Graph.Place.NAME
