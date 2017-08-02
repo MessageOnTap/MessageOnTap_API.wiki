@@ -1,5 +1,5 @@
 # Summary
-###Fields
+### Fields
 |DataType|Name|
 |--------|----|
 |String|mPackageName|
@@ -7,14 +7,14 @@
 |LongSparseArray&lt;Task&gt;|mTasks|
 |long|lastTID|
 
-###Public Constructors
+### Public Constructors
 |Function|
 |--------|
 |Session(String,Task)|
 |Session(Task)|
 
 
-###Public Methods
+### Public Methods
 |Return Type|Function|
 |-----------|--------|
 |String|getPackageName()|
