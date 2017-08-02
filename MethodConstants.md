@@ -12,4 +12,3 @@
 |String|SEND_MESSAGE|
 |String|PMS_TYPE|
 |ComponentName|SAMPLE_PLUGIN|
-<br><br><br>
