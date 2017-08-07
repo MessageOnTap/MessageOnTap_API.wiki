@@ -50,7 +50,7 @@ newNode.addTag(EntityAttributes.Graph.Person.Name);
 |Type| Graph.Place.Type |"place"|
 |Name| Graph.Place.NAME |Place Name|
 |GPS Coordinate| Graph.Place.GPS_COORDINATE |Place Coordinates|
-|Stress Address| Graph.Place.STREET_ADDRESS |Street name and No.|
+|Street Address| Graph.Place.STREET_ADDRESS |Street name and No.|
 |PLACE_CATEGORY| Graph.Place.PLACE_CATEGORY |The visited places|
 |Node id| Graph.Place.NODE_ID |Node id in ParseTree|
 
