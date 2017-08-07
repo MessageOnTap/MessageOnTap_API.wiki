@@ -1,3 +1,10 @@
+# Usage
+```java
+    HashMap<Long, Long> tidFindAllDocName = new HashMap<>();
+
+    tidFindAllDocName.put(sid, createTask(sid, MethodConstants.GRAPH_TYPE,
+                    MethodConstants.GRAPH_METHOD_RETRIEVE, params));
+```
 # Summary
 ### Fields
 |DataType|Name|
