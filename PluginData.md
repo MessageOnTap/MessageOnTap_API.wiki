@@ -1,4 +1,4 @@
-PluginData is the data which need to pass to PluginManagerService when the plugin is installed. 
+For every MessageOnTap plugin, there are two kinds of data which are very important: trigger and custom tags. Developers should pass give these two data to PluginManagerService to achieve its own function. 
 
 # Usage
 ```java
@@ -23,6 +23,8 @@ PluginData is the data which need to pass to PluginManagerService when the plugi
                 Mood.UNKNOWN, Direction.INCOMING);
         triggerArrayList.add(trigger1);
         clearLists(mMandatory, mOptional);
+
+
         //trigger 2: I can send you XXX
         mMandatory.add("TAG_I");
         mMandatory.add("TAG_SEND");
@@ -34,6 +36,7 @@ PluginData is the data which need to pass to PluginManagerService when the plugi
         Trigger trigger2 = new Trigger("calendar_trigger_two", mMandatory, mOptional, constraints2,
                 Mood.IMPERATIVE, Direction.OUTGOING);
         triggerArrayList.add(trigger2);
+
         // Category two: without file name
         // trigger 3: Can you send me the file on this topic
         // second example: send me the file please
@@ -47,6 +50,7 @@ PluginData is the data which need to pass to PluginManagerService when the plugi
                 constraints3, Mood.UNKNOWN, Direction.INCOMING);
         triggerArrayList.add(trigger3);
         clearLists(mMandatory, mOptional);
+
         // trigger 4: I want to send you the doc we talked about earlier
         // second example: I'll share my document
         mOptional.add("TAG_I");
@@ -64,6 +68,7 @@ PluginData is the data which need to pass to PluginManagerService when the plugi
         triggerListHasName.add(trigger2);
         clearLists(mMandatory, mOptional);
         Log.e(TAG, "returning plugin data");
+
         //Todo:taglist
         return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, Globals.TYPE_TAG_SET))
                 .triggerSet(JSONUtils.simpleObjectToJson(triggerArrayList, Globals.TYPE_TRIGGER_SET));
