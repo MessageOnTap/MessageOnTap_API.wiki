@@ -1,3 +1,4 @@
+![](https://github.com/adamyi/MessageOnTap_API/blob/master/images/session.jpg)
 # Usage
 ```java
  @Override
