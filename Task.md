@@ -1,3 +1,4 @@
+Task is an important concept in MessageOnTap plugin development. For every action to show on the phone, such as poping up UI or auto-send some messages, developers need to send PluginManagerService with a task that contains type and content in it.
 # Usage
 ```java
 @Override
