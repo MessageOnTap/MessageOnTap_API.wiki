@@ -1,4 +1,5 @@
 |Function|Description|
+|--------|-----------|
 |setAlarm (long alarmTime)|Redirect users to the page of the system built-in Alarm application with the extracted time from messages.|
 |composeEmail (String recipientEmailAddress)|Redirect users to the page of the Gmail application with the extracted recipient email address|
 |dialPhoneNumber (String phoneNumber)|Dials the extracted phone number|
