@@ -1,1 +1,1 @@
-MessageOnTap Core 
+In MessageOnTap development framework, MessageOnTap-Core does the heavy lifting to offer message acquisition, message understanding, common action shortcuts, and personal graph operations.
