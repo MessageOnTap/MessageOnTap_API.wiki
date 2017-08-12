@@ -1,4 +1,4 @@
-MessageOnTap provides a set of built-in actions (e.g., dial numbers, send messages, compose emails, add an event to the calendar, etc) based on common tasks users would need to perform in conversations.
+MessageOnTap provides a set of built-in action shortcuts (e.g., dial numbers, send messages, compose emails, add an event to the calendar, etc) based on common tasks users would need to perform in conversations.
 
 # Summary
 |Function|Description|
