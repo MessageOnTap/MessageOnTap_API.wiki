@@ -1,0 +1,1 @@
+MessageOnTap centralizes end-users’ personal data into a personal graph, making it very easy to retrieve or update personal data. Plugin developers can communicate with MessageOnTap to query all kinds of personal data through a unied interface, and then choose to present either useful prompts or direct actions for end-users to simplify any of their tasks they might have.
