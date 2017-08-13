@@ -6,6 +6,32 @@ To work with the MessageOnTap framework, an IM plugin would need to set up the f
 2. in build.gradle. 
 3. extends a MessageOnTapPlugin service. 
 
+## AndroidManifest.xml
+Your app must declare your plugin service with an intent-filter in its manifest. You can choose your own service name; in the following example, it is "SamplePlugin"
+```xml
+<service android:name=".SamplePlugin"
+    android:label="@string/plugin_title">
+    <intent-filter>
+        <action android:name="edu.cmu.chimps.messageontap_prototype.Plugin" />
+    </intent-filter>
+    <meta-data android:name="description"
+        android:value="@string/plugin_description" />
+    <meta-data android:name="settingsActivity"
+        android:value=".SamplePluginSettingsActivity" />
+</service>
+```
+
+## build.gradle
+Please remember to get the latest version of MessageOnTap!
+```gradle
+...
+    compile 'messageontap:api:0.3.2'
+...
+```
+
+## MessageOnTapPlugin Service
+
+
 ------
 The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
 
