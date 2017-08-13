@@ -126,6 +126,20 @@ createTask(sid, MethodConstants.GRAPH_TYPE,
 ### Handle the Task Respond
 After a task is finished, the function newTaskResponded() will be called. Developers can choose to create a new task again or end this session.
 ```java
+    @Override
+    protected void newTaskResponded(long sid, long tid, HashMap<String, Object> params) throws Exception {
+        Log.e(TAG, "Got task response!");
+        Log.e(TAG, JSONUtils.hashMapToString(params));
+        Log.e(TAG, "Ending session " + sid);
+        endSession(sid);
+        Log.e(TAG, "Session ended");
+    }
+```
+
+### End Session
+```java
+    long sid = SESSION_ID;
+    endSession(sid);
 ```
 ------
 The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
