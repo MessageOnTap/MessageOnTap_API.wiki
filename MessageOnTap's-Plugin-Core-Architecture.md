@@ -20,10 +20,9 @@ Your app must declare your plugin service with an intent-filter in its manifest.
         android:value=".SamplePluginSettingsActivity" />
 </service>
 ```
-If you want an icon for your plugin, add this line in your code. 
+If you want an icon for your plugin, you may put your icon file in folder res/drawable and add this line in your code. 
 ```xml
 <application
-    ...
     android:icon="@drawable/yourIcon"
     ....
 </application>
@@ -38,6 +37,43 @@ Please remember to get the latest version of MessageOnTap!
 ```
 
 ## MessageOnTapPlugin Service
+### Initialize the plugin with PluginData
+The iPluginData() will pass two parameters to PluginManager: 
+- Customized tags defined by developers
+- The trigger which will activate the function of this plugin
+```java
+public static final String TAG = "SamplePlugin";
+
+    /**
+     * Return the trigger criteria of this plug-in. This will be called when
+     * MessageOnTap is started (when this plugin is already enabled) or when
+     * this plugin is being enabled.
+     *
+     * @return PluginData containing the trigger
+     */
+    @Override
+    protected PluginData iPluginData() {
+        Log.e(TAG, "getting plugin data");
+
+        //Create Keyword List for Tag
+        Set<String> reList = new HashSet<>();
+        reList.add("test");
+
+        //Create Tag List
+        Set<Tag> tagList = new HashSet<>();
+        tagList.add(new Tag("test", reList));
+
+        //Create a trigger Set
+        Set<Trigger> triggers = new HashSet<>();    //All the triggers in this plugin
+
+        //Create a trigger
+        Set<String> triggerTags = new HashSet<>();  //The tags in a trigger
+        triggerTags.add("test");
+        triggerList.add(new Trigger("test", triggerTags));
+
+        return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, JSONUtils.TYPE_TAG_SET)).triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET));
+    }
+```
 
 
 ------
