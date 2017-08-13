@@ -6,6 +6,15 @@ To work with the MessageOnTap framework, an IM plugin would need to set up the f
 2. in build.gradle. 
 3. extends a MessageOnTapPlugin service. 
 
+
+# build.gradle
+Please remember to get the latest version of MessageOnTap!
+```gradle
+...
+    compile 'messageontap:api:0.3.2'
+...
+```
+
 # AndroidManifest.xml
 Your app must declare your plugin service with an intent-filter in its manifest. You can choose your own service name; in the following example, it is "SamplePlugin"
 ```xml
@@ -28,13 +37,6 @@ If you want an icon for your plugin, you may put your icon file in folder res/dr
 </application>
 ```
 
-# build.gradle
-Please remember to get the latest version of MessageOnTap!
-```gradle
-...
-    compile 'messageontap:api:0.3.2'
-...
-```
 
 # MessageOnTapPlugin Service
 There are five steps for creating a new MessageOnTapPlugin Service in your plugin:
@@ -51,54 +53,54 @@ The iPluginData() will pass two parameters to PluginManager:
 ```java
 public static final String TAG = "SamplePlugin";
 
-    /**
-     * Return the trigger criteria of this plug-in. This will be called when
-     * MessageOnTap is started (when this plugin is already enabled) or when
-     * this plugin is being enabled.
-     *
-     * @return PluginData containing the trigger
-     */
-    @Override
-    protected PluginData iPluginData() {
-        Log.e(TAG, "getting plugin data");
+/**
+ * Return the trigger criteria of this plug-in. This will be called when
+ * MessageOnTap is started (when this plugin is already enabled) or when
+ * this plugin is being enabled.
+ *
+ * @return PluginData containing the trigger
+ */
+@Override
+protected PluginData iPluginData() {
+    Log.e(TAG, "getting plugin data");
 
-        //Create Keyword List for Tag
-        Set<String> reList = new HashSet<>();
-        reList.add("test");
+    //Create Keyword List for Tag
+    Set<String> reList = new HashSet<>();
+    reList.add("test");
 
-        //Create a trigger Set
-        Set<Trigger> triggers = new HashSet<>();    //All the triggers in this plugin
+    //Create a trigger Set
+    Set<Trigger> triggers = new HashSet<>();    //All the triggers in this plugin
+   
+    //Create Tag List
+    Set<Tag> tagList = new HashSet<>();
+    tagList.add(new Tag("test", reList));
 
-        //Create Tag List
-        Set<Tag> tagList = new HashSet<>();
-        tagList.add(new Tag("test", reList));
+    //Create a trigger
+    Set<String> triggerTags = new HashSet<>();  //The tags in a trigger
+    triggerTags.add("test");
+    triggerList.add(new Trigger("test", triggerTags));
 
-        //Create a trigger
-        Set<String> triggerTags = new HashSet<>();  //The tags in a trigger
-        triggerTags.add("test");
-        triggerList.add(new Trigger("test", triggerTags));
-
-        return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, JSONUtils.TYPE_TAG_SET)).
-triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET));
-    }
+    return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, JSONUtils.TYPE_TAG_SET)).
+                 triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET));
+}
 ```
 
 ## Initialize A New [Session](https://github.com/chentc/MessageOnTap/wiki/Session)
 
 ```java
-    @Override
-    protected void initNewSession(long sid, HashMap<String, Object> params) throws Exception {
-        Log.e(TAG, "Session created here!");
-        Log.e(TAG, JSONUtils.hashMapToString(params));
-        Log.e(TAG, "parse tree: " + ((ParseTree) JSONUtils.jsonToSimpleObject((String) params.get("tree")
+@Override
+protected void initNewSession(long sid, HashMap<String, Object> params) throws Exception {
+    Log.e(TAG, "Session created here!");
+    Log.e(TAG, JSONUtils.hashMapToString(params));
+    Log.e(TAG, "parse tree: " + ((ParseTree) JSONUtils.jsonToSimpleObject((String) params.get("tree")
                                                , JSONUtils.TYPE_PARSE_TREE)).toString());
-        HashMap<String, Object> reqParams = new HashMap<>();
-        reqParams.put("key1", "value1");
-        reqParams.put("key2", "value2");
-        reqParams.put("key3", "value3");
-        // TID is something we might need to implement stateflow inside a plugin.
-        long tid = createTask(sid, MethodConstants.PMS_TYPE, "test", params);
-    }
+    HashMap<String, Object> reqParams = new HashMap<>();
+    reqParams.put("key1", "value1");
+    reqParams.put("key2", "value2");
+    reqParams.put("key3", "value3");
+    // TID is something we might need to implement stateflow inside a plugin.
+    long tid = createTask(sid, MethodConstants.PMS_TYPE, "test", params);
+}
 ```
 
 ## Now Create A New [Task](https://github.com/chentc/MessageOnTap/wiki/Task)
@@ -133,20 +135,20 @@ createTask(sid, MethodConstants.GRAPH_TYPE,
 ## Handle the Task Respond
 After a task is finished, the function newTaskResponded() will be called. Developers can choose to create a new task again or end this session.
 ```java
-    @Override
-    protected void newTaskResponded(long sid, long tid, HashMap<String, Object> params) throws Exception {
-        Log.e(TAG, "Got task response!");
-        Log.e(TAG, JSONUtils.hashMapToString(params));
-        Log.e(TAG, "Ending session " + sid);
-        endSession(sid);
-        Log.e(TAG, "Session ended");
-    }
+@Override
+protected void newTaskResponded(long sid, long tid, HashMap<String, Object> params) throws Exception {
+    Log.e(TAG, "Got task response!");
+    Log.e(TAG, JSONUtils.hashMapToString(params));
+    Log.e(TAG, "Ending session " + sid);
+    endSession(sid);
+    Log.e(TAG, "Session ended");
+}
 ```
 
 ## End Session
 ```java
-    long sid = SESSION_ID;
-    endSession(sid);
+long sid = SESSION_ID;
+endSession(sid);
 ```
 ------
 The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
