@@ -6,7 +6,7 @@ To work with the MessageOnTap framework, an IM plugin would need to set up the f
 2. in build.gradle. 
 3. extends a MessageOnTapPlugin service. 
 
-## AndroidManifest.xml
+# AndroidManifest.xml
 Your app must declare your plugin service with an intent-filter in its manifest. You can choose your own service name; in the following example, it is "SamplePlugin"
 ```xml
 <service android:name=".SamplePlugin"
@@ -28,7 +28,7 @@ If you want an icon for your plugin, you may put your icon file in folder res/dr
 </application>
 ```
 
-## build.gradle
+# build.gradle
 Please remember to get the latest version of MessageOnTap!
 ```gradle
 ...
@@ -36,8 +36,8 @@ Please remember to get the latest version of MessageOnTap!
 ...
 ```
 
-## MessageOnTapPlugin Service
-### Initialize the plugin with PluginData
+# MessageOnTapPlugin Service
+## Initialize the plugin with PluginData
 The iPluginData() will pass two parameters to PluginManager: 
 - Customized tags defined by developers
 - The trigger which will activate the function of this plugin
@@ -76,7 +76,7 @@ triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET)
     }
 ```
 
-### Initialize a new [session](https://github.com/chentc/MessageOnTap/wiki/Session)
+## Initialize A New [Session](https://github.com/chentc/MessageOnTap/wiki/Session)
 
 ```java
     @Override
@@ -94,7 +94,7 @@ triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET)
     }
 ```
 
-### Now Create A [Task](https://github.com/chentc/MessageOnTap/wiki/Task)
+## Now Create A New [Task](https://github.com/chentc/MessageOnTap/wiki/Task)
 With a task, you can easily connect make: 
 - User Interface showing on user's phone
 - Actions such as making phone call and replying messages
@@ -123,7 +123,7 @@ createTask(sid, MethodConstants.GRAPH_TYPE,
            MethodConstants.GRAPH_METHOD_RETRIEVE, params);
 ```
 
-### Handle the Task Respond
+## Handle the Task Respond
 After a task is finished, the function newTaskResponded() will be called. Developers can choose to create a new task again or end this session.
 ```java
     @Override
@@ -136,7 +136,7 @@ After a task is finished, the function newTaskResponded() will be called. Develo
     }
 ```
 
-### End Session
+## End Session
 ```java
     long sid = SESSION_ID;
     endSession(sid);
