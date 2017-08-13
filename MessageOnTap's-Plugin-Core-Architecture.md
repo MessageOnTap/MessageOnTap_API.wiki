@@ -59,22 +59,52 @@ public static final String TAG = "SamplePlugin";
         Set<String> reList = new HashSet<>();
         reList.add("test");
 
+        //Create a trigger Set
+        Set<Trigger> triggers = new HashSet<>();    //All the triggers in this plugin
+
         //Create Tag List
         Set<Tag> tagList = new HashSet<>();
         tagList.add(new Tag("test", reList));
-
-        //Create a trigger Set
-        Set<Trigger> triggers = new HashSet<>();    //All the triggers in this plugin
 
         //Create a trigger
         Set<String> triggerTags = new HashSet<>();  //The tags in a trigger
         triggerTags.add("test");
         triggerList.add(new Trigger("test", triggerTags));
 
-        return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, JSONUtils.TYPE_TAG_SET)).triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET));
+        return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, JSONUtils.TYPE_TAG_SET)).
+triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET));
     }
 ```
 
+### Initialize a new [session](https://github.com/chentc/MessageOnTap/wiki/Session)
+
+```java
+    @Override
+    protected void initNewSession(long sid, HashMap<String, Object> params) throws Exception {
+        Log.e(TAG, "Session created here!");
+        Log.e(TAG, JSONUtils.hashMapToString(params));
+        Log.e(TAG, "parse tree: " + ((ParseTree) JSONUtils.jsonToSimpleObject((String) params.get("tree")
+                                               , JSONUtils.TYPE_PARSE_TREE)).toString());
+        HashMap<String, Object> reqParams = new HashMap<>();
+        reqParams.put("key1", "value1");
+        reqParams.put("key2", "value2");
+        reqParams.put("key3", "value3");
+        // TID is something we might need to implement stateflow inside a plugin.
+        long tid = createTask(sid, MethodConstants.PMS_TYPE, "test", params);
+    }
+```
+
+### Now Create A [Task](https://github.com/chentc/MessageOnTap/wiki/Task)
+With a task, you can easily connect make: 
+- User Interface showing on user's phone
+- Actions such as making phone call and replying messages
+- PersonGraph Search to get multi-source Personal data
+
+```java
+//Example of Personal Graph Retrieve
+createTask(sid, MethodConstants.GRAPH_TYPE, 
+           MethodConstants.GRAPH_METHOD_RETRIEVE, params)
+```
 
 ------
 The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
