@@ -37,6 +37,13 @@ Please remember to get the latest version of MessageOnTap!
 ```
 
 # MessageOnTapPlugin Service
+There are five steps for creating a new MessageOnTapPlugin Service in your plugin:
+1. Initialize the plugin with PluginData
+2. Initialize A New Session
+3. Now Create A New Task
+4. Handle the Task Respond
+5. End Session
+
 ## Initialize the plugin with PluginData
 The iPluginData() will pass two parameters to PluginManager: 
 - Customized tags defined by developers
