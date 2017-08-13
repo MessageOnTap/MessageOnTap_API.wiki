@@ -6,4 +6,4 @@
 - [Mood](https://github.com/chentc/MessageOnTap/wiki/Mood)
 - [Relation](https://github.com/chentc/MessageOnTap/wiki/Relation)
 - [Direction](https://github.com/chentc/MessageOnTap/wiki/Direction)
-- Example Plugins
+#### Example Plugins
