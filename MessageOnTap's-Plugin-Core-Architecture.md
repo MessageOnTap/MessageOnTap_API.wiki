@@ -101,11 +101,32 @@ With a task, you can easily connect make:
 - PersonGraph Search to get multi-source Personal data
 
 ```java
-//Example of Personal Graph Retrieve
-createTask(sid, MethodConstants.GRAPH_TYPE, 
-           MethodConstants.GRAPH_METHOD_RETRIEVE, params)
+//Example of Showing UI
+long sid = SESSION_ID;
+createTask(sid, MethodConstants.UI_TYPE,
+                MethodConstants.UI_METHOD_SHOW_BUBBLE, params);
 ```
 
+```java
+//Example of Personal Graph Retrieve
+long sid = SESSION_ID;
+MethodConstants.ACTION_TYPE,
+            MethodConstants.ACTION_METHOD_SETTEXT, params)
+```
+
+```java
+//Example of Personal Graph Retrieve
+long sid = SESSION_ID;
+params.put(ServiceAttributes.Graph.SYNTAX_TREE,
+                    JSONUtils.simpleObjectToJson(treeForSearch1.get(sid), JSONUtils.TYPE_PARSE_TREE));
+createTask(sid, MethodConstants.GRAPH_TYPE, 
+           MethodConstants.GRAPH_METHOD_RETRIEVE, params);
+```
+
+### Handle the Task Respond
+After a task is finished, the function newTaskResponded() will be called. Developers can choose to create a new task again or end this session.
+```java
+```
 ------
 The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
 
