@@ -1,4 +1,9 @@
-For every action to show on the phone, such as poping up UI or auto-send some messages, developers need to send PluginManagerService with a task that contains type and content in it.
+For every action to show on the phone, such as popping up UI or auto-send some messages, developers need to send PluginManagerService with a task that contains type and content in it.
+
+Things that you can do with a task. 
+- UIService
+- UIAction
+- PersonalGraph
 # Usage
 ```java
 @Override
