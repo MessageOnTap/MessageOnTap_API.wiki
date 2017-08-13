@@ -20,6 +20,14 @@ Your app must declare your plugin service with an intent-filter in its manifest.
         android:value=".SamplePluginSettingsActivity" />
 </service>
 ```
+If you want an icon for your plugin, add this line in your code. 
+```xml
+<application
+    ...
+    android:icon="@drawable/yourIcon"
+    ....
+</application>
+```
 
 ## build.gradle
 Please remember to get the latest version of MessageOnTap!
