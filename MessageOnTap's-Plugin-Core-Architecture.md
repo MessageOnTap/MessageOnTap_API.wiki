@@ -117,7 +117,7 @@ createTask(sid, MethodConstants.UI_TYPE,
 ```
 
 ```java
-//Example of Personal Graph Retrieve
+//Example of Action Retrieve
 long sid = SESSION_ID;
 MethodConstants.ACTION_TYPE,
             MethodConstants.ACTION_METHOD_SETTEXT, params)
@@ -146,6 +146,7 @@ protected void newTaskResponded(long sid, long tid, HashMap<String, Object> para
 ```
 
 ## End Session
+If your plugin finished all the tasks and ready for the next time of trigger match, call endSession(long sid) to end the current session. 
 ```java
 long sid = SESSION_ID;
 endSession(sid);
