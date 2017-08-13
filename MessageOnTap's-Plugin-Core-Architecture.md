@@ -10,4 +10,4 @@ To work with the MessageOnTap framework, an IM plugin would need to set up the f
 The IM plugins developed within MessageOnTap framework communicates with the MessageOnTap-core 
 
 
-<img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/core_plugin_architecture.jpg"/>
+<img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/core_plugin_architecture.png"/>
