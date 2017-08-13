@@ -7,7 +7,7 @@ To work with the MessageOnTap framework, an IM plugin would need to set up the f
 3. extends a MessageOnTapPlugin service. 
 
 ------
-The IM plugins developed within MessageOnTap framework communicates with the MessageOnTap-core 
+The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
 
 
 <img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/core_plugin_architecture.png"/>
