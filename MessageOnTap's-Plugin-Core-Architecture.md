@@ -67,8 +67,8 @@ protected PluginData iPluginData() {
     Set<String> regexList = new HashSet<>();
     reList.add("test");
 
-    //Create a trigger Set
-    Set<Trigger> triggers = new HashSet<>();    //All the triggers in this plugin
+    // All the semantic templates in this plugin.
+    Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
    
     //Create Tag List
     Set<Tag> tagList = new HashSet<>();
