@@ -51,21 +51,20 @@ The iPluginData() will pass two parameters to PluginManager:
 - Customized tags defined by developers
 - The trigger which will activate the function of this plugin
 ```java
-public static final String TAG = "SamplePlugin";
+public static final String TAG = "SmartContacts";
 
 /**
- * Return the trigger criteria of this plug-in. This will be called when
- * MessageOnTap is started (when this plugin is already enabled) or when
- * this plugin is being enabled.
- *
+ * Initialize Plugin Data. 
+ * Plugin can set up one or more semantic templates to 
+ * recognize corresponding number message pattern. 
  * @return PluginData containing the trigger
  */
 @Override
 protected PluginData iPluginData() {
-    Log.e(TAG, "getting plugin data");
+    Log.i(TAG, "Initializing plugin data...");
 
-    //Create Keyword List for Tag
-    Set<String> reList = new HashSet<>();
+    // Create a list of regular expressions. 
+    Set<String> regexList = new HashSet<>();
     reList.add("test");
 
     //Create a trigger Set
@@ -73,15 +72,15 @@ protected PluginData iPluginData() {
    
     //Create Tag List
     Set<Tag> tagList = new HashSet<>();
-    tagList.add(new Tag("test", reList));
+    tagList.add(new Tag(COMMON_TAG.PHONE_NUMBER, ""));
 
     //Create a trigger
     Set<String> triggerTags = new HashSet<>();  //The tags in a trigger
     triggerTags.add("test");
     triggerList.add(new Trigger("test", triggerTags));
 
-    return new PluginData().tagSet(JSONUtils.simpleObjectToJson(tagList, JSONUtils.TYPE_TAG_SET)).
-                 triggerSet(JSONUtils.simpleObjectToJson(triggerList, JSONUtils.TYPE_TRIGGER_SET));
+    return new PluginData().semanticTemplate
+            (toJson(triggerList,TYPE_SEMANTIC_TEMPLATE_SET));
 }
 ```
 
