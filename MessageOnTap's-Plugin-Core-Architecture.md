@@ -63,10 +63,6 @@ public static final String TAG = "SmartContacts";
 protected PluginData iPluginData() {
     Log.i(TAG, "Initializing plugin data...");
 
-    // Create a list of regular expressions. 
-    Set<String> regexList = new HashSet<>();
-    reList.add("test");
-
     // All the semantic templates in this plugin.
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
    
@@ -74,13 +70,14 @@ protected PluginData iPluginData() {
     Set<Tag> tagList = new HashSet<>();
     tagList.add(new Tag(COMMON_TAG.PHONE_NUMBER, ""));
 
-    //Create a trigger
-    Set<String> triggerTags = new HashSet<>();  //The tags in a trigger
-    triggerTags.add("test");
-    triggerList.add(new Trigger("test", triggerTags));
+    // A semantic template that matches any messages that contain a phone number. 
+    semanticTemplates.add(new SemanticTemplate("phone number", triggerTags));
+    // A semantic template that matches any messages that contain a name 
+       and a keyword indicating a phone number. 
+    semanticTemplates.add(new SemanticTemplate("phone number request", triggerTags));
 
     return new PluginData().semanticTemplate
-            (toJson(triggerList,TYPE_SEMANTIC_TEMPLATE_SET));
+            (toJson(semanticTemplates,TYPE_SEMANTIC_TEMPLATES));
 }
 ```
 
