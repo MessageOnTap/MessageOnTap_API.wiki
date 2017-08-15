@@ -99,8 +99,7 @@ protected PluginData iPluginData() {
                                            Mood.INTERROGTIVE));
    
     // Send the customized plugin data to MessageOnTap core Plugin Manager
-    return new PluginData().semanticTemplate
-            (toJson(semanticTemplates,TYPE_SEMANTIC_TEMPLATES));
+    return new PluginData().semanticTemplate(toJson(semanticTemplates,TYPE_SEMANTIC_TEMPLATES));
 }
 ```
 
