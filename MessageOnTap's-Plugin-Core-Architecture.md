@@ -58,8 +58,6 @@ The iPluginData() will pass two parameters to PluginManager:
  */
 @Override
 protected PluginData iPluginData() {
-
-    // All the semantic templates in this plugin.
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
     /**
       * Semantic Template I:
@@ -71,11 +69,9 @@ protected PluginData iPluginData() {
 
     Set<Tag> phoneNumberTags = new HashSet<>();
   
-    phoneNumberTags.add(new Tag(COMMON_TAG.PHONE_NUMBER, "", TAG_TYPE.MANDATORY));  
-    phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), "", TAG_TYPE.OPTIONAL);
-    semanticTemplates.add(new SemanticTemplate("phone_number", 
-                                           phoneNumberTags, 
-                                           Direction.INCOMING));
+    phoneNumberTags.add(new Tag(COMMON_TAG.PHONE_NUMBER, new HashSet<>(), TAG_TYPE.MANDATORY));  
+    phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), new HashSet<>(), TAG_TYPE.OPTIONAL);
+    semanticTemplates.add(new SemanticTemplate("phone_number", phoneNumberTags, Direction.INCOMING));
   
   
     /**
@@ -89,11 +85,11 @@ protected PluginData iPluginData() {
 
     Set<Tag> phoneNumberRequestTags = new HashSet<>();
 
-    phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME),"", TAG_TYPE.MANDATORY);
-    phoneNumberRequestTags.add(new Tag("phone number keyword", 
+    phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME), new HashSet<>(), TAG_TYPE.MANDATORY);
+    phoneNumberRequestTags.add(new Tag("phone_number_keyword", 
                                    new HashSet<String>(Arrays.asList({"number", "phone", "telephone", "cell"})),
                                    TAG_TYPE.MANDATORY));
-    semanticTemplates.add(new SemanticTemplate("phone number request",phoneNumberRequestTags, Direction.INCOMING, 
+    semanticTemplates.add(new SemanticTemplate("phone_number_request",phoneNumberRequestTags, Direction.INCOMING, 
                                            Mood.INTERROGTIVE));
    
     // Send the customized plugin data to MessageOnTap core Plugin Manager
