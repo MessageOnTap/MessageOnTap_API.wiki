@@ -51,8 +51,6 @@ The iPluginData() will pass two parameters to PluginManager:
 - Customized tags defined by developers
 - The trigger which will activate the function of this plugin
 ```java
-public static final String TAG = "SmartContacts";
-
 /**
  * Initialize Plugin Data. 
  * Plugin can set up one or more semantic templates to 
@@ -61,44 +59,46 @@ public static final String TAG = "SmartContacts";
  */
 @Override
 protected PluginData iPluginData() {
-    Log.i(TAG, "Initializing plugin data...");
-
     // All the semantic templates in this plugin.
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
-   
-    //Create Tag List
-    Set<Tag> tagsPhoneNumberMadatory = new HashSet<>();
-    tagsPhoneNumber.add(new Tag(COMMON_TAG.PHONE_NUMBER, ""));
+
+    /****************************Semantic Template I******************************/
+    /**
+      * This template can recognize all the incoming messages with phone numbers
+      * eg: Mike changed his phone to 412-100-1000
+      *     You can call 412-200-2000 for help 
+      */
+    Set<Tag> phoneNumberTags = new HashSet<>();
   
-    
-	Set<Tag> tagsPhoneNumberOptional = new HashSet<>();
-    tagsPhoneNumberOptional.add(new Tag(COMMON_TAG.PERSON_NAME), "");
+    phoneNumberTags.add(new Tag(COMMON_TAG.PHONE_NUMBER, "", TAG_TYPE.MANDATORY));  
+    phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), "", TAG_TYPE.OPTIONAL);//an optional tag
+    semanticTemplates.add(new SemanticTemplate("phone_number", 
+                                           phoneNumberTags, 
+                                           Direction.INCOMING));
+    /*****************************************************************************/
+  
+  
+    /****************************Semantic Template II*****************************/
+    /**
+      * The following code defined a customized tag with four keywords, "number", "phone",
+      * "telephone", "cell"
+      * This template can recognize all the incoming messages that request phone numbers 
+      * eg: What is you phone number?
+      *     Do you have Mike's telephone number?
+      */
+    Set<Tag> phoneNumberRequestTags = new HashSet<>();
+    phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME),"", TAG_TYPE.MANDATORY);
+    phoneNumberRequestTags.add(new Tag("phone number keyword", 
+                                   new HashSet<String>(Arrays.asList({"number", "phone",
+                                                                  "telephone", "cell"})),
+                                   TAG_TYPE.MANDATORY));//a customized tag added
 
-    Set<String> tagsPhoneNumberRequest = new HashSet<>();
-    tagsPhoneNumberRequest.add("phone");
-    tagsPhoneNumberRequest.add("number");
-    tagsPhoneNumberRequest.add("phone number");
-
-    Set<Tag> tagsPhoneNumberKeyword = new HashSet<>();
-    tagsPhoneNumberKeyword.add(new Tag(COMMON_TAG.PERSON_NAME),"");
-    tagsPhoneNumberKeyword.add(new Tag("phone number keyword"), phoneNumberKeyword);
-
-    // A semantic template that matches any messages that contain a phone number. 
-    semanticTemplates
-             .add(
-             new SemanticTemplate("phone number mandatory",tagsPhoneNumberMadatory), 
-             new SemanticTemplate("phone number optional", tagsPhoneNumberOptional),
-             Direction.INCOMING
-      );
-    // A semantic template that matches any messages that contain a name and a keyword indicating a phone number. 
-    semanticTemplates
-             .add(
-             new SemanticTemplate("phone number request mandatory", tagsPhoneNumberRequest), 
-             null, 
-             Direction.INCOMING, 
-             Mood.INTERROGTIVE
-    );
-
+    semanticTemplates.add(new SemanticTemplate("phone number request",
+                                           phoneNumberRequestTags, 
+                                           Direction.INCOMING, 
+                                           Mood.INTERROGTIVE));
+   
+    // Send the customized plugin data to MessageOnTap core Plugin Manager
     return new PluginData().semanticTemplate
             (toJson(semanticTemplates,TYPE_SEMANTIC_TEMPLATES));
 }
