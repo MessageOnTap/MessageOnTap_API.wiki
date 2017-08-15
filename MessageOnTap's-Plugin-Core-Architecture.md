@@ -85,18 +85,18 @@ protected PluginData iPluginData() {
 
     // A semantic template that matches any messages that contain a phone number. 
     semanticTemplates
-                 .add(
-                 new SemanticTemplate("phone number mandatory",tagsPhoneNumberMadatory), 
-                 new SemanticTemplate("phone number optional", tagsPhoneNumberOptional),
-                 Direction.INCOMING
+             .add(
+             new SemanticTemplate("phone number mandatory",tagsPhoneNumberMadatory), 
+             new SemanticTemplate("phone number optional", tagsPhoneNumberOptional),
+             Direction.INCOMING
       );
     // A semantic template that matches any messages that contain a name and a keyword indicating a phone number. 
     semanticTemplates
-      .add(
-      new SemanticTemplate("phone number request mandatory", tagsPhoneNumberRequest), 
-      null, 
-      Direction.INCOMING, 
-      Mood.INTERROGTIVE
+             .add(
+             new SemanticTemplate("phone number request mandatory", tagsPhoneNumberRequest), 
+             null, 
+             Direction.INCOMING, 
+             Mood.INTERROGTIVE
     );
 
     return new PluginData().semanticTemplate
