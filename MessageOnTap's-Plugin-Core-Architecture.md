@@ -104,7 +104,7 @@ With a task, you can easily connect make:
 - User Interface showing on user's phone
 - Actions such as making phone call and replying messages
 - PersonGraph Search to get multi-source Personal data
-
+The sid below should be the same long value as you call the initSession() function.
 ```java
 //Example of Showing UI
 long sid = SESSION_ID;
