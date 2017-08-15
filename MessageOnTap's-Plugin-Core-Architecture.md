@@ -61,36 +61,35 @@ protected PluginData iPluginData() {
 
     // All the semantic templates in this plugin.
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
-    /****************************Semantic Template I******************************/
     /**
-      * This template can recognize all the incoming messages with phone numbers
-      * Examples: Mike changed his phone to 412-100-1000
-      *           You can call 412-200-2000 for help 
+      * Semantic Template I:
+      * This template can recognize all the incoming messages with phone numbers.
+      * Examples: Mike changed his phone to 412-100-1000.
+      *           You can call 412-200-2000 for help. 
+      * An optional tag will be added in the following code.
       */
 
     Set<Tag> phoneNumberTags = new HashSet<>();
   
     phoneNumberTags.add(new Tag(COMMON_TAG.PHONE_NUMBER, "", TAG_TYPE.MANDATORY));  
-    //an optional tag is added here
     phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), "", TAG_TYPE.OPTIONAL);
     semanticTemplates.add(new SemanticTemplate("phone_number", 
                                            phoneNumberTags, 
                                            Direction.INCOMING));
-    /*****************************************************************************/
   
   
-    /****************************Semantic Template II*****************************/
     /**
-      * The following code defined a customized tag with four keywords, "number", "phone", "telephone", "cell"
-      * This template can recognize all the incoming messages that request phone numbers 
-      * Examples: What is you phone number?
+      * Semantic Template II:
+      * The following code defines a customized tag with four keywords, "number", "phone", "telephone", "cell".
+      * This template can recognize all the incoming messages that request phone numbers. 
+      * Examples: What is your phone number?
       *           Do you have Mike's telephone number?
+      * A customized tag will be added in the following code.
       */
 
     Set<Tag> phoneNumberRequestTags = new HashSet<>();
 
     phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME),"", TAG_TYPE.MANDATORY);
-    //a customized tag is added here
     phoneNumberRequestTags.add(new Tag("phone number keyword", 
                                    new HashSet<String>(Arrays.asList({"number", "phone", "telephone", "cell"})),
                                    TAG_TYPE.MANDATORY));
