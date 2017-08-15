@@ -62,7 +62,7 @@ protected PluginData iPluginData() {
     /**
       * Semantic Template I:
       * This template can recognize all the incoming messages with phone numbers.
-      * Examples: {Mike} changed his phone to {412-100-1000}.
+      * Examples: {Mike} just changed his number to {412-100-1000}.
       *           You can call {412-200-2000} for help. 
       * An optional tag will be added in the following code.
       */
