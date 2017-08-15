@@ -67,14 +67,37 @@ protected PluginData iPluginData() {
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
    
     //Create Tag List
-    Set<Tag> tagList = new HashSet<>();
-    tagList.add(new Tag(COMMON_TAG.PHONE_NUMBER, ""));
+    Set<Tag> tagsPhoneNumberMadatory = new HashSet<>();
+    tagsPhoneNumber.add(new Tag(COMMON_TAG.PHONE_NUMBER, ""));
+  
+    
+	Set<Tag> tagsPhoneNumberOptional = new HashSet<>();
+    tagsPhoneNumberOptional.add(new Tag(COMMON_TAG.PERSON_NAME), "");
+
+    Set<String> tagsPhoneNumberRequest = new HashSet<>();
+    tagsPhoneNumberRequest.add("phone");
+    tagsPhoneNumberRequest.add("number");
+    tagsPhoneNumberRequest.add("phone number");
+
+    Set<Tag> tagsPhoneNumberKeyword = new HashSet<>();
+    tagsPhoneNumberKeyword.add(new Tag(COMMON_TAG.PERSON_NAME),"");
+    tagsPhoneNumberKeyword.add(new Tag("phone number keyword"), phoneNumberKeyword);
 
     // A semantic template that matches any messages that contain a phone number. 
-    semanticTemplates.add(new SemanticTemplate("phone number", triggerTags));
-    // A semantic template that matches any messages that contain a name 
-       and a keyword indicating a phone number. 
-    semanticTemplates.add(new SemanticTemplate("phone number request", triggerTags));
+    semanticTemplates
+                 .add(
+                 new SemanticTemplate("phone number mandatory",tagsPhoneNumberMadatory), 
+                 new SemanticTemplate("phone number optional", tagsPhoneNumberOptional),
+                 Direction.INCOMING
+      );
+    // A semantic template that matches any messages that contain a name and a keyword indicating a phone number. 
+    semanticTemplates
+      .add(
+      new SemanticTemplate("phone number request mandatory", tagsPhoneNumberRequest), 
+      null, 
+      Direction.INCOMING, 
+      Mood.INTERROGTIVE
+    );
 
     return new PluginData().semanticTemplate
             (toJson(semanticTemplates,TYPE_SEMANTIC_TEMPLATES));
