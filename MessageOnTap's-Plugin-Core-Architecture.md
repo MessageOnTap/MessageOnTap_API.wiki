@@ -52,26 +52,27 @@ The iPluginData() will pass two parameters to PluginManager:
 - The trigger which will activate the function of this plugin
 ```java
 /**
- * Initialize Plugin Data. 
- * Plugin can set up one or more semantic templates to 
- * recognize corresponding number message pattern. 
- * @return PluginData containing the trigger
+ * Set the plugin data for initialization
+ * Plugin can set up one or more semantic templates to recognize corresponding number message pattern. 
+ * @return PluginData containing the semantic templates
  */
 @Override
 protected PluginData iPluginData() {
+
     // All the semantic templates in this plugin.
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
-
     /****************************Semantic Template I******************************/
     /**
       * This template can recognize all the incoming messages with phone numbers
-      * eg: Mike changed his phone to 412-100-1000
-      *     You can call 412-200-2000 for help 
+      * Examples: Mike changed his phone to 412-100-1000
+      *           You can call 412-200-2000 for help 
       */
+
     Set<Tag> phoneNumberTags = new HashSet<>();
   
     phoneNumberTags.add(new Tag(COMMON_TAG.PHONE_NUMBER, "", TAG_TYPE.MANDATORY));  
-    phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), "", TAG_TYPE.OPTIONAL);//an optional tag
+    //an optional tag is added here
+    phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), "", TAG_TYPE.OPTIONAL);
     semanticTemplates.add(new SemanticTemplate("phone_number", 
                                            phoneNumberTags, 
                                            Direction.INCOMING));
@@ -80,22 +81,20 @@ protected PluginData iPluginData() {
   
     /****************************Semantic Template II*****************************/
     /**
-      * The following code defined a customized tag with four keywords, "number", "phone",
-      * "telephone", "cell"
+      * The following code defined a customized tag with four keywords, "number", "phone", "telephone", "cell"
       * This template can recognize all the incoming messages that request phone numbers 
-      * eg: What is you phone number?
-      *     Do you have Mike's telephone number?
+      * Examples: What is you phone number?
+      *           Do you have Mike's telephone number?
       */
-    Set<Tag> phoneNumberRequestTags = new HashSet<>();
-    phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME),"", TAG_TYPE.MANDATORY);
-    phoneNumberRequestTags.add(new Tag("phone number keyword", 
-                                   new HashSet<String>(Arrays.asList({"number", "phone",
-                                                                  "telephone", "cell"})),
-                                   TAG_TYPE.MANDATORY));//a customized tag added
 
-    semanticTemplates.add(new SemanticTemplate("phone number request",
-                                           phoneNumberRequestTags, 
-                                           Direction.INCOMING, 
+    Set<Tag> phoneNumberRequestTags = new HashSet<>();
+
+    phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME),"", TAG_TYPE.MANDATORY);
+    //a customized tag is added here
+    phoneNumberRequestTags.add(new Tag("phone number keyword", 
+                                   new HashSet<String>(Arrays.asList({"number", "phone", "telephone", "cell"})),
+                                   TAG_TYPE.MANDATORY));
+    semanticTemplates.add(new SemanticTemplate("phone number request",phoneNumberRequestTags, Direction.INCOMING, 
                                            Mood.INTERROGTIVE));
    
     // Send the customized plugin data to MessageOnTap core Plugin Manager
