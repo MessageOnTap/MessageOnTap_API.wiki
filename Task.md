@@ -5,6 +5,28 @@ Things that you can do with a task.
 - UIAction
 - PersonalGraph
 # Usage
+The following example shows how to use a task to call MessageOnTap-core's UIService to show bubble. 
+```java
+int sid = SESSION_ID;          //You always need to initialize a task with a session id
+HashMap<String, Object> = params;         //All of the parameters of the related task type
+createTask(sid, MethodConstants.UI_TYPE,
+                        MethodConstants.UI_METHOD_SHOW_BUBBLE, params);
+```
+
+The following example shows how to use a task to call MessageOnTap-core's PersonalGraph to retrieve personal data.
+```java
+int sid = SESSION_ID;          //You always need to initialize a task with a session id
+HashMap<String, Object> = params;         //All of the parameters of the related task type
+createTask(sid, MethodConstants.GRAPH_TYPE,
+                        MethodConstants.GRAPH_METHOD_RETRIEVE, params);
+```
+The following example shows how to use a task to call MessageOnTap-core's UIActionThread to retrieve personal data.
+```java
+int sid = SESSION_ID;          //You always need to initialize a task with a session id
+HashMap<String, Object> = params;         //All of the parameters of the related task type
+createTask(sid, MethodConstants.ACTION_TYPE,
+        MethodConstants.ACTION_METHOD_SETTEXT, params);
+```
 ```java
 @Override
 protected void newTaskResponsed(long sid, long tid, HashMap<String, Object> params) throws Exception {
