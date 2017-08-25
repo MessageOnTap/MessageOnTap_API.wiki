@@ -1,5 +1,5 @@
 ### Wiki Catalog
-#### [Plugin-Core-Architecture](https://github.com/chentc/MessageOnTap/wiki/MessageOnTap's-Plugin-Core-Architecture)
+#### [Plugin-Core-Architecture](https://github.com/MessageOnTap/MessageOnTap_API/wiki/MessageOnTap's-Plugin-Core-Architecture)
 #### [Trigger](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Trigger)
 - [Tag](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Tag)
 - [Constraint](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Constraint)
