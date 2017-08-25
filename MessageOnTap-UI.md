@@ -1,16 +1,7 @@
-The UI for MessageOnTap comes with two parts. Once the user is introduced to MessageOnTap, they will see a list of available plugins on the phone. From here, they can choose to enable them or disable them. Since each plugin will have some settings individually, users can click to see the settings page of these plugins from here as well. 
+MessageOnTap renders its contextual user interfaces as "suggestion bubbles" on top of related messages. Plugins can customize the style of the suggestion bubbles through the requests to MessageOnTap core. As shown in the following picture, a plugin can customize the icon, the texts, and the background color of the bubble. Plugins cannot have flexibility in specifying the display position of the "suggestion bubbles" though, to keep overall layout consistency. 
 
+<img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/messageontap_ui_bubble.png" width="70%" height="70%"/>
 
-The second part of the MessageOnTap framework is related to MessageOnTap's core functionality. Plugins can follow the 
+For a similar reason, we have a built-in logic to dismiss bubbles. Users can trigger the bubble to expand for a cancel button, which can be used to dismiss the whole bubble immediately. 
 
-```java 
-//params.put(BUBBLE_FIRST_LINE, "Show GoogleDocs name");
-                    tidBubble.put(sid, createTask(sid, MethodConstants.UI_TYPE,
-                            MethodConstants.UI_METHOD_SHOW_BUBBLE, params));
-```
-
-```java
-params.put("Action SetText", selectedDocUrl.toString());                      //send URL
-            tidDocSend.put(sid, createTask(sid, MethodConstants.ACTION_TYPE,
-            MethodConstants.ACTION_METHOD_SETTEXT, params));
-```
+<img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/messageontap_ui_dismiss.png" width="70%" height="70%"/>
