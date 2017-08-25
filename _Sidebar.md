@@ -1,10 +1,10 @@
 ### Wiki Catalog
 #### [Plugin-Core-Architecture](https://github.com/chentc/MessageOnTap/wiki/MessageOnTap's-Plugin-Core-Architecture)
-#### [Trigger](https://github.com/chentc/MessageOnTap/wiki/Trigger)
-- [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
-- [Constraint](https://github.com/chentc/MessageOnTap/wiki/Constraint)
-#### [ParseTree](https://github.com/chentc/MessageOnTap/wiki/ParseTree)
-- [Mood](https://github.com/chentc/MessageOnTap/wiki/Mood)
-- [Relation](https://github.com/chentc/MessageOnTap/wiki/Relation)
-- [Direction](https://github.com/chentc/MessageOnTap/wiki/Direction)
+#### [Trigger](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Trigger)
+- [Tag](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Tag)
+- [Constraint](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Constraint)
+#### [ParseTree](https://github.com/MessageOnTap/MessageOnTap_API/wiki/ParseTree)
+- [Mood](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Mood)
+- [Relation](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Relation)
+- [Direction](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Direction)
 #### Example Plugins
