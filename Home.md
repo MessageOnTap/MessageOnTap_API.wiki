@@ -2,16 +2,17 @@ MessageOnTap is a development framework to implement intelligent plugins for ins
 
 Using the MessageOnTap framework, developers can create plugins for instant messaging apps such as Facebook Messenger, WhatsApp, WeChat, etc to extend basic messaging functionalities. Given easy access to both users instant messages and other types of personal data through MessageOnTap, MessageOnTap plugins can choose to either simply present a related piece of personal data for users to take a quick glimpse or offer users quick action shortcuts of functionalities if more user inputs are involved.
 
-[**Trigger**](https://github.com/chentc/MessageOnTap/wiki/Trigger)
+[**Semantic Templates**](https://github.com/chentc/MessageOnTap/wiki/Semantic-Templates)
+- [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
+- [Constraints](https://github.com/chentc/MessageOnTap/wiki/Constraint)
 
-   [     ParseTree](https://github.com/chentc/MessageOnTap/wiki/ParseTree)
+   [ParseTree](https://github.com/chentc/MessageOnTap/wiki/ParseTree)
 
    -   Node
    - [    Mood](https://github.com/chentc/MessageOnTap/wiki/Mood)
    - [    Direction](https://github.com/chentc/MessageOnTap/wiki/Direction)
 
-- [Tag](https://github.com/chentc/MessageOnTap/wiki/Tag)
-- [Constraints](https://github.com/chentc/MessageOnTap/wiki/Constraint)
+
 
 ## MessageOnTap
 
