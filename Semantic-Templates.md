@@ -1,4 +1,4 @@
-Trigger is an important concept which requires developers to understand in the MessageOnTap framework. It describes the conditions that incoming data should satisfy to activate related plugins. In MessageOnTap, developers can customize their own trigger. 
+Semantic templates specify what kind of messages a plugin deals with. Each semantic template composes of two components, meta-descriptors to capture message-level message pattern, and tags to capture phrase-level message pattern. Once a plugin is enabled, the plugin will need to register all semantic templates to the core so that next time core will use the templates to analyze upcoming instant messages. 
 
 
 # Usage
