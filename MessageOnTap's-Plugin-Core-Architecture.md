@@ -49,7 +49,7 @@ The iPluginData() will pass two parameters to PluginManager:
  * @return PluginData containing the semantic templates
  */
 @Override
-protected PluginData iPluginData() {
+protected Set<SemanticTemplate> semanticTemplates() {
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
     /**
       * Semantic Template I:
@@ -64,12 +64,11 @@ protected PluginData iPluginData() {
     phoneNumberTags.add(new Tag(ServiceAttributes.Internal.TAG_PHONE_NUMBER,
                 new HashSet<String>(), Tag.Type.MANDATORY);
 
-    phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), new HashSet<>(), TAG_TYPE.OPTIONAL);
+    phoneNumberTags.add(new Tag(ServiceAttributes.Internal.TAG_PERSON, new HashSet<>(), TAG_TYPE.OPTIONAL);
     semanticTemplates.add(new SemanticTemplate(
-.name("phone_number")
-.tags(phoneNumberTags)
-.direction(,Direction.INCOMING);
-  
+                  .name("phone_number")
+                  .tags(phoneNumberTags)
+                  .direction(Direction.INCOMING);
   
     /**
       * Semantic Template II:
@@ -82,7 +81,7 @@ protected PluginData iPluginData() {
 
     Set<Tag> phoneNumberRequestTags = new HashSet<>();
 
-    phoneNumberRequestTags.add(new Tag(COMMON_TAG.PERSON_NAME), new HashSet<>(), TAG_TYPE.MANDATORY);
+    phoneNumberRequestTags.add(new Tag(ServiceAttributes.Internal.TAG_PERSON, new HashSet<>(), TAG_TYPE.MANDATORY);
     phoneNumberRequestTags.add(new Tag("phone_number_keyword", 
                                    new HashSet<String>(Arrays.asList({"number", "phone", "telephone", "cell"})),
                                    TAG_TYPE.MANDATORY));
