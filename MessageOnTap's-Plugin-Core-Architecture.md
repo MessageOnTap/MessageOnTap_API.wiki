@@ -65,7 +65,10 @@ protected PluginData iPluginData() {
                 new HashSet<String>(), Tag.Type.MANDATORY);
 
     phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), new HashSet<>(), TAG_TYPE.OPTIONAL);
-    semanticTemplates.add(new SemanticTemplate(）.name("phone_number").tags(phoneNumberTags).direction(,Direction.INCOMING);
+    semanticTemplates.add(new SemanticTemplate(
+.name("phone_number")
+.tags(phoneNumberTags)
+.direction(,Direction.INCOMING);
   
   
     /**
