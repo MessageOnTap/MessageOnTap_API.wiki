@@ -1,1 +1,1 @@
-![One Loop of Session](../images/session.jpg)
+![One Loop of Session](https://github.com/MessageOnTap/MessageOnTap_API/blob/master/images/session.jpg)
