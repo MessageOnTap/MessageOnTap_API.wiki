@@ -29,14 +29,6 @@ Your app must declare your plugin service with an intent-filter in its manifest.
         android:value=".SamplePluginSettingsActivity" />
 </service>
 ```
-If you want an icon for your plugin, you may put your icon file in folder res/drawable and add this line in your code. 
-```xml
-<application
-    android:icon="@drawable/yourIcon"
-    ....
-</application>
-```
-
 
 # MessageOnTapPlugin Service
 There are five steps for creating a new MessageOnTapPlugin Service in your plugin:
