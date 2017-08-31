@@ -158,7 +158,3 @@ long sid = SESSION_ID;
 endSession(sid);
 ```
 ------
-The IM plugins developed within MessageOnTap framework communicate with the MessageOnTap-Core 
-
-
-<img src="https://github.com/chentc/MessageOnTap/blob/master/wiki/core_plugin_architecture.png"/>
