@@ -38,16 +38,17 @@ There are five steps for creating a new MessageOnTapPlugin Service in your plugi
 4. Handle the Task Respond
 5. End Session
 
-## Initialize the plugin with PluginData
-The iPluginData() will pass two parameters to PluginManager: 
-- Customized tags defined by developers
-- The trigger which will activate the function of this plugin
+## Register semantic templates
+
 ```java
 /**
- * Set the plugin data for initialization
- * Plugin can set up one or more semantic templates to recognize corresponding number message pattern. 
- * @return PluginData containing the semantic templates
- */
+  * Return the semantic templates of this plugin. This will be called when
+  * MessageOnTap is started (when this plugin is already enabled) or when
+  * this plugin is being enabled.
+  *
+  * @return semantic templates
+*/
+
 @Override
 protected Set<SemanticTemplate> semanticTemplates() {
     Set<SemanticTemplate> semanticTemplates = new HashSet<>();    
@@ -89,7 +90,7 @@ protected Set<SemanticTemplate> semanticTemplates() {
                                            Mood.INTERROGTIVE));
    
     // Send the customized plugin data to MessageOnTap core Plugin Manager
-    return new PluginData().semanticTemplate(toJson(semanticTemplates,TYPE_SEMANTIC_TEMPLATES));
+    return semanticTemplates;
 }
 ```
 
