@@ -139,8 +139,6 @@ params.put(ServiceAttributes.Graph.SYNTAX_TREE,
 createTask(sid, MethodConstants.GRAPH_TYPE, 
            MethodConstants.GRAPH_METHOD_RETRIEVE, params);
 ```
-##### Notice
-The SESSION_ID above should be the same with the long value as you call the initSession() function.
 
 ## Handle the Task Respond
 After a task is finished, the function newTaskResponded() will be called. Developers can choose to create a new task again or end this session.
