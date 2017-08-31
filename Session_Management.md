@@ -1,1 +1,1 @@
-![One Loop of Session](images/session.jpg)
+![One Loop of Session](../images/session.jpg)
