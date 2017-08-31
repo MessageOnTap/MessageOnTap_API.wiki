@@ -32,7 +32,7 @@ Your app must declare your plugin service with an intent-filter in its manifest.
 
 # MessageOnTapPlugin Service
 There are five steps for creating a new MessageOnTapPlugin Service in your plugin:
-1. Register semantic templates
+1. [Register semantic templates](#register-semantic-templates)
 2. Create a session
 3. Create a task
 4. Handle task responses
