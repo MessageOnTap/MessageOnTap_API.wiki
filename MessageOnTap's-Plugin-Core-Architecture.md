@@ -7,8 +7,8 @@ To work with the MessageOnTap framework, an IM plugin would need to set up the f
 3. extends a MessageOnTapPlugin service. 
 
 
-# build.gradle
-Please remember to get the latest version of MessageOnTap!
+# Dependency
+Add MessageOnTap API dependency to the build.gradle in your local project.
 ```gradle
 ...
     compile 'messageontap:api:0.3.2'
