@@ -1,5 +1,5 @@
 ### Wiki Catalog
-#### [Plugin-core communication]
+#### Plugin-core communication
 - [Tutorial](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Tutorial)
 - [Session managment](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Session_Management)
 #### [Semantic templates](https://github.com/MessageOnTap/MessageOnTap_API/wiki/Semantic-Templates)
