@@ -61,9 +61,11 @@ protected PluginData iPluginData() {
 
     Set<Tag> phoneNumberTags = new HashSet<>();
   
-    phoneNumberTags.add(new Tag(COMMON_TAG.PHONE_NUMBER, new HashSet<>(), TAG_TYPE.MANDATORY));  
+    phoneNumberTags.add(new Tag(ServiceAttributes.Internal.TAG_PHONE_NUMBER,
+                new HashSet<String>(), Tag.Type.MANDATORY);
+
     phoneNumberTags.add(new Tag(COMMON_TAG.PERSON_NAME), new HashSet<>(), TAG_TYPE.OPTIONAL);
-    semanticTemplates.add(new SemanticTemplate("phone_number", phoneNumberTags, Direction.INCOMING));
+    semanticTemplates.add(new SemanticTemplate(）.name("phone_number").tags(phoneNumberTags).direction(,Direction.INCOMING);
   
   
     /**
