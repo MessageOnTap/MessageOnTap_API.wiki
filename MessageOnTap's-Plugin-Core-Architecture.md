@@ -88,8 +88,7 @@ protected Set<SemanticTemplate> semanticTemplates() {
                                    TAG_TYPE.MANDATORY));
     semanticTemplates.add(new SemanticTemplate("phone_number_request",phoneNumberRequestTags, Direction.INCOMING, 
                                            Mood.INTERROGTIVE));
-   
-    // Send the customized plugin data to MessageOnTap core Plugin Manager
+  
     return semanticTemplates;
 }
 ```
